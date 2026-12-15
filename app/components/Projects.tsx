@@ -112,9 +112,9 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
                 <div className={shots ? "grid lg:grid-cols-12 gap-8 lg:gap-10" : "contents"}>
                   {shots && (
                   <div className="lg:col-span-8 xl:col-span-9 lg:order-2">
-                    <div className="flex gap-4 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-2 md:gap-5 lg:grid lg:grid-cols-2 lg:gap-6 lg:overflow-visible lg:pb-0">
+                    <div className="flex gap-4 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-2 md:grid md:grid-cols-2 md:gap-5 md:overflow-visible md:pb-0 lg:gap-6">
                       {shots.map((shot, i) => (
-                        <figure key={i} className="min-w-[82%] snap-center md:min-w-[60%] lg:min-w-0">
+                        <figure key={i} className="min-w-[82%] snap-center md:min-w-0">
                           <div className="relative overflow-hidden rounded-2xl border border-cyan-500/20 bg-black/40 shadow-[0_0_20px_rgba(6,182,212,0.12)]">
                             <img src={shot.src} alt={shot.caption} loading="lazy" className="block w-full h-auto" />
                           </div>
