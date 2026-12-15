@@ -22,7 +22,12 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
       title: "FEATURED",
       highlight: "WORKS",
       projects: [
-        { repo: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Backend", extra: { label: "Frontend repo", href: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Frontend" }, live: "https://shop-from-dubai-frontend.pages.dev/", title: "Shop From Dubai", category: "Freelance Client Project", tech: ["Node.js", "Express.js", "MongoDB", "Cloudinary", "JWT"], icon: <ShoppingBag size={22} />, desc: "Arabic (RTL) e-commerce store built for a client: REST API, JWT admin dashboard, products, categories, reviews and Cloudinary image uploads." },
+        { repo: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Backend", extra: { label: "Frontend repo", href: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Frontend" }, live: "https://shop-from-dubai-frontend.pages.dev/", title: "Shop From Dubai", category: "Freelance Client Project", tech: ["Node.js", "Express.js", "MongoDB", "Cloudinary", "JWT"], icon: <ShoppingBag size={22} />, desc: "Arabic (RTL) e-commerce store built for a client: REST API, JWT admin dashboard, products, categories, reviews and Cloudinary image uploads." , shots: [
+          { src: "/imges/shop-from-dubai-01-home.webp", caption: "Storefront home page, Arabic RTL layout" },
+          { src: "/imges/shop-from-dubai-02-categories.webp", caption: "Category browsing with filters and product grid" },
+          { src: "/imges/shop-from-dubai-03-product.webp", caption: "Product detail with price, gallery and WhatsApp purchase" },
+          { src: "/imges/shop-from-dubai-04-contact.webp", caption: "Order and contact: WhatsApp checkout and message form" }
+        ], },
         { repo: "https://github.com/MohamedIbrahem522/GradProjectYOLOv8-ArEn", title: "Graduation Project (YOLOv8)", category: "Computer Vision", tech: ["Python", "FastAPI", "YOLOv8"], icon: <GraduationCap size={22} />, desc: "Real-time object detection app with Arabic translations for class names. Awarded A+ Grade." },
         { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar E-Commerce API", category: "Full-Stack Solution", tech: ["Node.js", "Express.js", "MongoDB"], icon: <Layers size={22} />, desc: "E-commerce backend API built with Node.js, Express and MongoDB (category module)." },
         { repo: "https://github.com/MohamedIbrahem522/PC-Store", title: "PC-Store", category: "User Experience", tech: ["React.js", "HTML", "CSS", "Bootstrap"], icon: <Code2 size={22} />, desc: "Premium computer parts store featuring dynamic browsing and high-performance UI." },
@@ -36,7 +41,12 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
       title: "أبـرز",
       highlight: "الأعـمـال",
       projects: [
-        { repo: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Backend", extra: { label: "ريبو الواجهة", href: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Frontend" }, live: "https://shop-from-dubai-frontend.pages.dev/", title: "Shop From Dubai", category: "مشروع لعميل", tech: ["Node.js", "Express.js", "MongoDB", "Cloudinary", "JWT"], icon: <ShoppingBag size={22} />, desc: "متجر إلكتروني عربي (RTL) تم بناؤه لعميل: واجهة REST API، لوحة تحكم بمصادقة JWT، منتجات وتصنيفات وتقييمات ورفع صور عبر Cloudinary." },
+        { repo: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Backend", extra: { label: "ريبو الواجهة", href: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Frontend" }, live: "https://shop-from-dubai-frontend.pages.dev/", title: "Shop From Dubai", category: "مشروع لعميل", tech: ["Node.js", "Express.js", "MongoDB", "Cloudinary", "JWT"], icon: <ShoppingBag size={22} />, desc: "متجر إلكتروني عربي (RTL) تم بناؤه لعميل: واجهة REST API، لوحة تحكم بمصادقة JWT، منتجات وتصنيفات وتقييمات ورفع صور عبر Cloudinary." , shots: [
+          { src: "/imges/shop-from-dubai-01-home.webp", caption: "الصفحة الرئيسية للمتجر بواجهة عربية (RTL)" },
+          { src: "/imges/shop-from-dubai-02-categories.webp", caption: "تصفح التصنيفات مع الفلاتر وشبكة المنتجات" },
+          { src: "/imges/shop-from-dubai-03-product.webp", caption: "تفاصيل المنتج: السعر والمعرض والشراء عبر واتساب" },
+          { src: "/imges/shop-from-dubai-04-contact.webp", caption: "الطلب والتواصل: الشراء عبر واتساب ونموذج المراسلة" }
+        ], },
         { repo: "https://github.com/MohamedIbrahem522/GradProjectYOLOv8-ArEn", title: "مشروع التخرج (YOLOv8)", category: "رؤية حاسوبية", tech: ["Python", "FastAPI", "YOLOv8"], icon: <GraduationCap size={22} />, desc: "تطبيق للكشف عن الأشياء في الوقت الفعلي مع ترجمة عربية، حاصل على تقدير ممتاز +A." },
         { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar (API لمتجر إلكتروني)", category: "حلول برمجية متكاملة", tech: ["Node.js", "Express.js", "MongoDB"], icon: <Layers size={22} />, desc: "واجهة برمجية (API) خلفية لمتجر إلكتروني مبنية بالتقنيات التالية: Node.js، Express، MongoDB (وحدة التصنيفات)." },
         { repo: "https://github.com/MohamedIbrahem522/PC-Store", title: "متجر الحاسوب PC-Store", category: "تجربة المستخدم", tech: ["React.js", "HTML", "CSS", "Bootstrap"], icon: <Code2 size={22} />, desc: "سوق أجهزة كمبيوتر متميز يركز على تجربة المستخدم والأداء العالي للواجهات." },
@@ -76,14 +86,16 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           onScroll={handleScroll}
           className="flex md:grid md:grid-cols-3 overflow-x-auto md:overflow-visible no-scrollbar snap-x snap-mandatory gap-8 md:gap-10 pb-10 md:pb-0"
         >
-          {t.projects.map((project, idx) => (
+          {t.projects.map((project, idx) => {
+            const shots = "shots" in project ? project.shots : undefined;
+            return (
             <motion.div 
               key={idx}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: idx * 0.1 }}
-              className="min-w-[85vw] md:min-w-full snap-center group relative h-full"
+              className={`min-w-[85vw] md:min-w-full snap-center group relative h-full ${shots ? "md:col-span-3" : ""}`}
             >
               <div className="absolute inset-0 bg-cyan-500/10 blur-2xl rounded-[2.5rem] opacity-60 md:group-hover:opacity-100 md:group-hover:bg-cyan-500/20 transition-all duration-700"></div>
               
@@ -97,46 +109,69 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
                   <span className="text-[10px] font-black text-cyan-400/80 tracking-[0.15em] uppercase">{project.category}</span>
                 </div>
 
-                <div className="relative mb-6">
-                  <div className="absolute inset-0 bg-cyan-500/20 blur-xl rounded-full opacity-50"></div>
-                  <div className="relative w-14 h-14 bg-black border border-cyan-500/40 rounded-2xl flex items-center justify-center text-cyan-400 md:group-hover:text-black md:group-hover:bg-cyan-500 transition-all duration-500 shadow-[0_0_20px_rgba(6,182,212,0.2)]">
-                    {project.icon}
-                  </div>
-                </div>
-
-                <div className="flex-grow text-start">
-                  <h3 className="text-2xl text-white font-bold mb-4 md:group-hover:text-cyan-400 transition-colors leading-tight">{project.title}</h3>
-                  <p className="text-gray-400 text-sm leading-relaxed mb-8 font-medium opacity-80 md:group-hover:opacity-100">{project.desc}</p>
-                </div>
-
-                <div className="flex flex-wrap gap-2 mb-10 mt-auto">
-                  {project.tech.map((tag, i) => (
-                    <span key={i} className="px-3 py-1 bg-cyan-500/5 border border-cyan-500/20 rounded-lg text-[10px] text-cyan-200/70 font-bold md:group-hover:border-cyan-500/50 md:group-hover:text-cyan-100 transition-all">{tag}</span>
-                  ))}
-                </div>
-
-                <div className="pt-6 border-t border-white/10">
-                  {"live" in project && project.live && (
-                    <a href={project.live} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between group/live w-full px-2 mb-3">
-                      <span className="text-[11px] font-black text-cyan-400 md:group-hover/live:text-cyan-300 transition-colors tracking-widest uppercase">{isAr ? "زيارة الموقع الحي" : "Live Site"}</span>
-                      <div className="w-10 h-10 rounded-full bg-cyan-500 border border-cyan-400 flex items-center justify-center text-black transition-all duration-500 md:group-hover/live:scale-110">
-                        <ExternalLink size={18} />
-                      </div>
-                    </a>
-                  )}
-                  <a href={project.repo} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between group/btn w-full px-2">
-                    <span className="text-[11px] font-black text-gray-500 md:group-hover/btn:text-cyan-400 transition-colors tracking-widest uppercase">View Project</span>
-                    <div className="w-10 h-10 rounded-full bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 md:group-hover/btn:bg-cyan-500 md:group-hover/btn:text-black transition-all duration-500 md:group-hover/btn:rotate-[360deg]">
-                      <Github size={18} />
+                <div className={shots ? "grid lg:grid-cols-12 gap-8 lg:gap-10" : "contents"}>
+                  {shots && (
+                  <div className="lg:col-span-8 xl:col-span-9 lg:order-2">
+                    <div className="flex gap-4 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-2 md:gap-5 lg:grid lg:grid-cols-2 lg:gap-6 lg:overflow-visible lg:pb-0">
+                      {shots.map((shot, i) => (
+                        <figure key={i} className="min-w-[82%] snap-center md:min-w-[60%] lg:min-w-0">
+                          <div className="relative overflow-hidden rounded-2xl border border-cyan-500/20 bg-black/40 shadow-[0_0_20px_rgba(6,182,212,0.12)]">
+                            <img src={shot.src} alt={shot.caption} loading="lazy" className="block w-full h-auto" />
+                          </div>
+                          <figcaption className="mt-2 flex items-start gap-2 text-[10px] md:text-xs font-bold text-gray-400 leading-relaxed">
+                            <span className="text-cyan-400/80 tabular-nums">{String(i + 1).padStart(2, "0")}</span>
+                            <span>{shot.caption}</span>
+                          </figcaption>
+                        </figure>
+                      ))}
                     </div>
-                  </a>
-                  {"extra" in project && project.extra && (
-                    <a href={project.extra.href} target="_blank" rel="noopener noreferrer" className="block mt-3 px-2 text-[11px] font-black text-cyan-400/80 hover:text-cyan-300 tracking-widest uppercase">{project.extra.label} ↗</a>
+                  </div>
                   )}
+                  <div className={shots ? "lg:col-span-4 xl:col-span-3 flex flex-col lg:order-1" : "contents"}>
+                    <div className="relative mb-6">
+                      <div className="absolute inset-0 bg-cyan-500/20 blur-xl rounded-full opacity-50"></div>
+                      <div className="relative w-14 h-14 bg-black border border-cyan-500/40 rounded-2xl flex items-center justify-center text-cyan-400 md:group-hover:text-black md:group-hover:bg-cyan-500 transition-all duration-500 shadow-[0_0_20px_rgba(6,182,212,0.2)]">
+                        {project.icon}
+                      </div>
+                    </div>
+
+                    <div className="flex-grow text-start">
+                      <h3 className="text-2xl text-white font-bold mb-4 md:group-hover:text-cyan-400 transition-colors leading-tight">{project.title}</h3>
+                      <p className="text-gray-400 text-sm leading-relaxed mb-8 font-medium opacity-80 md:group-hover:opacity-100">{project.desc}</p>
+                    </div>
+
+                    <div className="flex flex-wrap gap-2 mb-10 mt-auto">
+                      {project.tech.map((tag, i) => (
+                        <span key={i} className="px-3 py-1 bg-cyan-500/5 border border-cyan-500/20 rounded-lg text-[10px] text-cyan-200/70 font-bold md:group-hover:border-cyan-500/50 md:group-hover:text-cyan-100 transition-all">{tag}</span>
+                      ))}
+                    </div>
+
+                    <div className="pt-6 border-t border-white/10">
+                      {"live" in project && project.live && (
+                        <a href={project.live} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between group/live w-full px-2 mb-3">
+                          <span className="text-[11px] font-black text-cyan-400 md:group-hover/live:text-cyan-300 transition-colors tracking-widest uppercase">{isAr ? "زيارة الموقع الحي" : "Live Site"}</span>
+                          <div className="w-10 h-10 rounded-full bg-cyan-500 border border-cyan-400 flex items-center justify-center text-black transition-all duration-500 md:group-hover/live:scale-110">
+                            <ExternalLink size={18} />
+                          </div>
+                        </a>
+                      )}
+                      <a href={project.repo} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between group/btn w-full px-2">
+                        <span className="text-[11px] font-black text-gray-500 md:group-hover/btn:text-cyan-400 transition-colors tracking-widest uppercase">View Project</span>
+                        <div className="w-10 h-10 rounded-full bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 md:group-hover/btn:bg-cyan-500 md:group-hover/btn:text-black transition-all duration-500 md:group-hover/btn:rotate-[360deg]">
+                          <Github size={18} />
+                        </div>
+                      </a>
+                      {"extra" in project && project.extra && (
+                        <a href={project.extra.href} target="_blank" rel="noopener noreferrer" className="block mt-3 px-2 text-[11px] font-black text-cyan-400/80 hover:text-cyan-300 tracking-widest uppercase">{project.extra.label} ↗</a>
+                      )}
+                    </div>
+                  </div>
+
                 </div>
               </div>
             </motion.div>
-          ))}
+            );
+          })}
         </div>
 
         <div className="flex md:hidden justify-center gap-2 mt-2">
