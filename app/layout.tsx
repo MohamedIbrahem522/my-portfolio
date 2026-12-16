@@ -10,13 +10,41 @@ const cairo = Cairo({
 });
 
 // بيانات الموقع (SEO)
+const siteUrl = "https://my-portfolio-gamma-five-35.vercel.app";
+const shareTitle = "Mohamed Ibrahem | Full-Stack Developer (React & Node.js)";
+const shareDescription =
+  "Portfolio of Mohamed Ibrahem, full-stack developer: React and Node.js web apps, REST APIs with Express and MongoDB, and a YOLOv8 real-time object detection project.";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "Mohamed Ibrahem | Portfolio",
   description: "Full Stack Developer & AI & Computer Vision Explorer",
   icons: {
     icon: "/icon.png?v=1",
     shortcut: "/icon.png?v=1",
     apple: "/icon.png?v=1",
+  },
+  openGraph: {
+    type: "website",
+    url: siteUrl,
+    siteName: "Mohamed Ibrahem",
+    title: shareTitle,
+    description: shareDescription,
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: "Mohamed Ibrahem portfolio home page",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: shareTitle,
+    description: shareDescription,
+    images: ["/og-image.png"],
   },
 };
 
