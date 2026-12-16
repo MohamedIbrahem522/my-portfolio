@@ -36,7 +36,7 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         type: "image/png",
-        alt: "Mohamed Ibrahem portfolio home page",
+        alt: "Mohamed Ibrahem — Full-Stack Developer (React & Node.js)",
       },
     ],
   },
