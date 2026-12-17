@@ -3,6 +3,7 @@ import React, { useState, useRef } from "react";
 import { motion } from "framer-motion";
 import { Github, GraduationCap, Layers, ShoppingBag, Code2, Film, Rocket, School, ExternalLink } from "lucide-react";
 
+// Card copy keeps only claims the linked repos support (review 2026-12-17).
 const Projects = ({ lang }: { lang: "ar" | "en" }) => {
   const isAr = lang === "ar";
   const scrollRef = useRef<HTMLDivElement>(null);
