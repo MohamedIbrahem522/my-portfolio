@@ -23,7 +23,7 @@ export default function Home() {
       ],
       hero: {
         greeting: "Hi, I'm",
-        desc: "Building dynamic web apps with React.js & Node.js | Exploring the frontiers of AI & Computer Vision (YOLO).",
+        desc: "Building dynamic web apps with React.js & Node.js | Exploring the frontiers of AI & Computer Vision (YOLO).",
         cvBtn: "Download CV",
         contactBtn: "Let's Talk",
       },
@@ -38,7 +38,7 @@ export default function Home() {
       ],
       hero: {
         greeting: "أهلاً، أنا",
-        desc: "أقوم ببناء تطبيقات ويب ديناميكية باستخدام React.js و Node.js | مع استكشاف آفاق الذكاء الاصطناعي والرؤية الحاسوبية (YOLO).",
+        desc: "أقوم ببناء تطبيقات ويب ديناميكية باستخدام React.js و Node.js | مع استكشاف آفاق الذكاء الاصطناعي والرؤية الحاسوبية (YOLO).",
         cvBtn: "تحميل الـ CV",
         contactBtn: "تحدث معي",
       },
