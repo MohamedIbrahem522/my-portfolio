@@ -29,7 +29,12 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/shop-from-dubai-03-product.webp", caption: "Product detail with price, gallery and WhatsApp purchase" },
           { src: "/imges/shop-from-dubai-04-contact.webp", caption: "Order and contact: WhatsApp checkout and message form" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/PC-Store", live: "https://pc-store-six-peach.vercel.app/", liveLabel: "Live demo", title: "PC-Store", category: "Storefront Demo", tech: ["React.js", "JavaScript", "CSS", "Arabic / English (RTL)"], icon: <Code2 size={22} />, desc: "Bilingual computer-parts storefront built with React: 83 products, full Arabic RTL layout with an EN switch, category browsing and product pages. Demo only. No real orders or payments." },
+        { repo: "https://github.com/MohamedIbrahem522/PC-Store", live: "https://pc-store-six-peach.vercel.app/", liveLabel: "Live demo", title: "PC-Store", category: "Storefront Demo", tech: ["React.js", "JavaScript", "CSS", "Arabic / English (RTL)"], icon: <Code2 size={22} />, desc: "Bilingual computer-parts storefront built with React: 83 products, full Arabic RTL layout with an EN switch, category browsing and product pages. Demo only. No real orders or payments." , shots: [
+          { src: "/imges/pc-store-01-home-ar.png", caption: "Home page in Arabic RTL: category bar, today's deals and category browsing" },
+          { src: "/imges/pc-store-02-catalogue-ar.png", caption: "Catalogue: all 83 parts with search plus category and brand filters" },
+          { src: "/imges/pc-store-03-product-mobile-ar.png", caption: "Product page on a phone: price, stock and add to cart" },
+          { src: "/imges/pc-store-04-home-en.png", caption: "Same home page after switching the language to English (LTR)" }
+        ], },
         { repo: "https://github.com/MohamedIbrahem522/GradProjectYOLOv8-ArEn", title: "Graduation Project (YOLOv8)", category: "Computer Vision", tech: ["Python", "YOLOv8", "OpenCV"], icon: <GraduationCap size={22} />, desc: "Real-time object detection app with Arabic translations for class names. Graduation project graded Excellent." },
         { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar E-Commerce API", category: "Full-Stack Solution", tech: ["Node.js", "Express.js", "MongoDB"], icon: <Layers size={22} />, desc: "E-commerce backend API built with Node.js, Express and MongoDB (category module)." },
         { repo: "https://github.com/MohamedIbrahem522/MoMovie", title: "MO Movie Hub", category: "Modern Web App", tech: ["Next.js", "Tailwind CSS", "API"], icon: <Film size={22} />, desc: "Cinematic dashboard with real-time data fetching and optimized user journey." },
@@ -48,7 +53,12 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/shop-from-dubai-03-product.webp", caption: "تفاصيل المنتج: السعر والمعرض والشراء عبر واتساب" },
           { src: "/imges/shop-from-dubai-04-contact.webp", caption: "الطلب والتواصل: الشراء عبر واتساب ونموذج المراسلة" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/PC-Store", live: "https://pc-store-six-peach.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "متجر الحاسوب PC-Store", category: "واجهة متجر (ديمو)", tech: ["React.js", "JavaScript", "CSS", "عربي / إنجليزي (RTL)"], icon: <Code2 size={22} />, desc: "واجهة متجر أجهزة كمبيوتر ثنائية اللغة (عربي RTL وإنجليزي) مبنية بـ React: 83 منتجاً، تصفح بالأقسام وصفحات منتجات. للعرض فقط، لا توجد طلبات أو مدفوعات حقيقية." },
+        { repo: "https://github.com/MohamedIbrahem522/PC-Store", live: "https://pc-store-six-peach.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "متجر الحاسوب PC-Store", category: "واجهة متجر (ديمو)", tech: ["React.js", "JavaScript", "CSS", "عربي / إنجليزي (RTL)"], icon: <Code2 size={22} />, desc: "واجهة متجر أجهزة كمبيوتر ثنائية اللغة (عربي RTL وإنجليزي) مبنية بـ React: 83 منتجاً، تصفح بالأقسام وصفحات منتجات. للعرض فقط، لا توجد طلبات أو مدفوعات حقيقية." , shots: [
+          { src: "/imges/pc-store-01-home-ar.png", caption: "الصفحة الرئيسية بواجهة عربية (RTL): شريط الأقسام وعروض النهارده وتصفح الأقسام" },
+          { src: "/imges/pc-store-02-catalogue-ar.png", caption: "الكتالوج: كل الـ83 قطعة مع بحث وفلترة بالقسم والماركة" },
+          { src: "/imges/pc-store-03-product-mobile-ar.png", caption: "صفحة المنتج على الموبايل: السعر والمخزون وأضف للسلة" },
+          { src: "/imges/pc-store-04-home-en.png", caption: "نفس الصفحة الرئيسية بعد التبديل للإنجليزية (LTR)" }
+        ], },
         { repo: "https://github.com/MohamedIbrahem522/GradProjectYOLOv8-ArEn", title: "مشروع التخرج (YOLOv8)", category: "رؤية حاسوبية", tech: ["Python", "YOLOv8", "OpenCV"], icon: <GraduationCap size={22} />, desc: "تطبيق للكشف عن الأشياء في الوقت الفعلي مع ترجمة عربية. تقدير مشروع التخرج: امتياز." },
         { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar (API لمتجر إلكتروني)", category: "حلول برمجية متكاملة", tech: ["Node.js", "Express.js", "MongoDB"], icon: <Layers size={22} />, desc: "واجهة برمجية (API) خلفية لمتجر إلكتروني مبنية بالتقنيات التالية: Node.js، Express، MongoDB (وحدة التصنيفات)." },
         { repo: "https://github.com/MohamedIbrahem522/MoMovie", title: "منصة MO Movie", category: "تطبيقات الويب الحديثة", tech: ["Next.js", "Tailwind CSS", "API"], icon: <Film size={22} />, desc: "مجمع بيانات سينمائي يوفر تجربة استكشاف سلسة واحترافية لعشاق الأفلام." },
