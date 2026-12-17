@@ -26,7 +26,7 @@ const Hero = ({ lang, t, userData }: any) => {
           </div>
 
           {/* الاسم الرئيسي */}
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-[900] mb-2 leading-[1.2] text-white whitespace-normal lg:whitespace-nowrap font-cairo">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-[900] mb-2 leading-[1.4] sm:leading-[1.35] lg:leading-[1.2] text-white whitespace-normal lg:whitespace-nowrap font-cairo">
             {isAr ? (
               <>{userData.name.ar.split(" ")[0]} <span className="text-[#06b6d4]">{userData.name.ar.split(" ")[1]}</span></>
             ) : (
@@ -47,7 +47,7 @@ const Hero = ({ lang, t, userData }: any) => {
           </div>
 
           {/* الوصف الشخصي */}
-          <div className={`text-gray-400 mb-10 max-w-2xl mx-auto lg:mx-0 text-base sm:text-lg leading-relaxed font-cairo 
+          <div className={`text-gray-400 mb-10 max-w-2xl mx-auto lg:mx-0 text-base sm:text-lg leading-relaxed text-pretty font-cairo 
             ${isAr ? "lg:border-r-4 lg:pr-6" : "lg:border-l-4 lg:pl-6"} border-[#06b6d4]`}>
             {t.hero.desc.split("|").map((line: string, idx: number) => (
               <p key={idx} className="font-medium mb-1">{line.trim()}</p>

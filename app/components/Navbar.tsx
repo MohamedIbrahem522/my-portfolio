@@ -112,12 +112,12 @@ const Navbar: React.FC<NavbarProps> = ({ lang, setLang, t }) => {
           </div>
 
           {/* Navigation Links - ديزاينك الأصلي */}
-          <div className="hidden md:flex items-center gap-1 bg-white/[0.03] p-1 rounded-full border border-white/[0.05]">
+          <div className="hidden md:flex items-center gap-1 bg-white/[0.03] p-1 rounded-full border border-white/[0.05] shrink-0">
             {t.nav.map((item: any, i: number) => (
               <button
                 key={i}
                 onClick={() => scrollToSection(item.id)}
-                className="relative px-5 py-2 rounded-full text-[10px] uppercase font-black tracking-widest text-gray-400 hover:text-white transition-all duration-300 group/link"
+                className="relative px-3 lg:px-5 py-2 rounded-full text-[10px] uppercase font-black tracking-widest text-gray-400 hover:text-white transition-all duration-300 group/link whitespace-nowrap shrink-0"
               >
                 <span className="relative z-10">{item.name}</span>
                 <span className="absolute inset-0 bg-[#06b6d4]/10 rounded-full scale-0 group-hover/link:scale-100 transition-transform duration-300" />
