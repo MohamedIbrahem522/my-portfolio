@@ -150,25 +150,15 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
                   <span className="text-[10px] font-black text-cyan-400/80 tracking-[0.15em] uppercase">{project.category}</span>
                 </div>
 
-                <div className={shots ? "grid lg:grid-cols-12 gap-8 lg:gap-10" : "contents"}>
+                <div className={shots ? "flex flex-col gap-6 lg:gap-8" : "contents"}>
                   {shots && (
-                  <div className="lg:col-span-8 xl:col-span-9 lg:order-2">
-                    <div className="flex gap-4 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-2 md:grid md:grid-cols-2 md:gap-5 md:overflow-visible md:pb-0 lg:gap-6">
-                      {shots.map((shot, i) => (
-                        <figure key={i} className="min-w-[82%] snap-center md:min-w-0">
-                          <div className="relative overflow-hidden rounded-2xl border border-cyan-500/20 bg-black/40 shadow-[0_0_20px_rgba(6,182,212,0.12)]">
-                            <img src={shot.src} alt={shot.caption} loading="lazy" className="block w-full h-auto" />
-                          </div>
-                          <figcaption className="mt-2 flex items-start gap-2 text-[10px] md:text-xs font-bold text-gray-400 leading-relaxed">
-                            <span className="text-cyan-400/80 tabular-nums">{String(i + 1).padStart(2, "0")}</span>
-                            <span>{shot.caption}</span>
-                          </figcaption>
-                        </figure>
-                      ))}
+                  <div className="w-full">
+                    <div className="relative overflow-hidden rounded-2xl border border-cyan-500/20 bg-black/40 shadow-[0_0_20px_rgba(6,182,212,0.12)] aspect-[1400/775]">
+                      <img src={shots[0].src} alt={project.title} loading="lazy" className="block w-full h-full object-cover" />
                     </div>
                   </div>
                   )}
-                  <div className={shots ? "lg:col-span-4 xl:col-span-3 flex flex-col lg:order-1" : "contents"}>
+                  <div className={shots ? "flex flex-col" : "contents"}>
                     <div className="relative mb-6">
                       <div className="absolute inset-0 bg-cyan-500/20 blur-xl rounded-full opacity-50"></div>
                       <div className="relative w-14 h-14 bg-black border border-cyan-500/40 rounded-2xl flex items-center justify-center text-cyan-400 md:group-hover:text-black md:group-hover:bg-cyan-500 transition-all duration-500 shadow-[0_0_20px_rgba(6,182,212,0.2)]">
