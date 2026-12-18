@@ -39,7 +39,10 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/yolo-01-docs.webp", caption: "Swagger UI from a local run: the single POST /predict endpoint" },
           { src: "/imges/yolo-02-output.webp", caption: "Output of a real /predict call on a street photo: one bus and three people, boxes drawn by YOLOv8" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar E-Commerce API", category: "Full-Stack Solution", tech: ["Node.js", "Express.js", "MongoDB"], icon: <Layers size={22} />, desc: "E-commerce backend API built with Node.js, Express and MongoDB (category module)." },
+        { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar E-Commerce API", category: "Backend API", tech: ["Node.js", "Express.js", "MongoDB", "JWT", "Cloudinary"], icon: <Layers size={22} />, desc: "Backend only, no UI and no live demo: a REST API for a store with JWT and Google sign-in, email/OTP verification, and categories, products, users, reviews and orders, plus image uploads and transactional email. Needs a MongoDB instance to run." , shots: [
+          { src: "/imges/bazaar-01-root.webp", caption: "GET / on a local run: the API's health banner" },
+          { src: "/imges/bazaar-02-categories.webp", caption: "GET /api/categories against a local MongoDB, with three sample categories inserted for the screenshot" }
+        ], },
         { repo: "https://github.com/MohamedIbrahem522/mo-movie", live: "https://mo-movie.vercel.app/", liveLabel: "Live demo", title: "MO Movie Hub", category: "Movie Discovery App", tech: ["Next.js 14", "Tailwind CSS", "TMDB API"], icon: <Film size={22} />, desc: "Movie discovery app on Next.js 14: trending and top-rated lists, live search and a detail page for every film, all fed by the TMDB API, with a dark mode toggle." , shots: [
           { src: "/imges/movie-01-home.webp", caption: "Home: trending films from the TMDB API" },
           { src: "/imges/movie-02-detail.webp", caption: "Film detail page: poster, overview, release date, rating" },
@@ -81,7 +84,10 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/yolo-01-docs.webp", caption: "واجهة Swagger من تشغيل محلي: نقطة النهاية الوحيدة POST /predict" },
           { src: "/imges/yolo-02-output.webp", caption: "نتيجة نداء حقيقي لـ /predict على صورة شارع: أتوبيس وثلاثة أشخاص، والمربعات مرسومة بـ YOLOv8" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar (API لمتجر إلكتروني)", category: "حلول برمجية متكاملة", tech: ["Node.js", "Express.js", "MongoDB"], icon: <Layers size={22} />, desc: "واجهة برمجية (API) خلفية لمتجر إلكتروني مبنية بالتقنيات التالية: Node.js، Express، MongoDB (وحدة التصنيفات)." },
+        { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar (API لمتجر إلكتروني)", category: "واجهة برمجية خلفية", tech: ["Node.js", "Express.js", "MongoDB", "JWT", "Cloudinary"], icon: <Layers size={22} />, desc: "خلفية فقط، بدون واجهة وبدون نسخة تجريبية: واجهة REST لمتجر فيها تسجيل دخول بـ JWT وجوجل، وتأكيد بالبريد ورمز OTP، وأقسام ومنتجات ومستخدمين وتقييمات وطلبات، مع رفع الصور والبريد التلقائي. تحتاج قاعدة MongoDB لتعمل." , shots: [
+          { src: "/imges/bazaar-01-root.webp", caption: "استجابة GET / من تشغيل محلي: رسالة تعريف الـ API" },
+          { src: "/imges/bazaar-02-categories.webp", caption: "استجابة /api/categories من MongoDB محلي، مع ثلاثة أقسام تجريبية أُدخلت للتصوير" }
+        ], },
         { repo: "https://github.com/MohamedIbrahem522/mo-movie", live: "https://mo-movie.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "منصة MO Movie", category: "تطبيق اكتشاف أفلام", tech: ["Next.js 14", "Tailwind CSS", "TMDB API"], icon: <Film size={22} />, desc: "تطبيق لاكتشاف الأفلام مبني على Next.js 14: قوائم الأكثر رواجًا والأعلى تقييمًا، بحث مباشر، وصفحة تفاصيل لكل فيلم، والبيانات كلها من TMDB API، مع وضع ليلي." , shots: [
           { src: "/imges/movie-01-home.webp", caption: "الرئيسية: الأفلام الرائجة من TMDB" },
           { src: "/imges/movie-02-detail.webp", caption: "صفحة الفيلم: البوستر والملخص وتاريخ الإصدار والتقييم" },
