@@ -23,7 +23,7 @@ export default function Home() {
       ],
       hero: {
         greeting: "Hi, I'm",
-        desc: "Building dynamic web apps with React.js & Node.js | Exploring the frontiers of AI & Computer Vision (YOLO).",
+        desc: "Junior backend and full-stack developer building REST APIs with Node.js, TypeScript and MongoDB, plus the React front ends that use them. Graduation project: real-time object detection with YOLOv8.",
         cvBtn: "Download CV",
         contactBtn: "Let's Talk",
       },
@@ -38,7 +38,7 @@ export default function Home() {
       ],
       hero: {
         greeting: "أهلاً، أنا",
-        desc: "أقوم ببناء تطبيقات ويب ديناميكية باستخدام React.js و Node.js | مع استكشاف آفاق الذكاء الاصطناعي والرؤية الحاسوبية (YOLO).",
+        desc: "مطور باك إند وفل ستاك مبتدئ. بأبني واجهات برمجية REST بـ Node.js و MongoDB، وواجهات React اللي بتستخدمها. مشروع التخرج: كشف أجسام لحظي بـ YOLOv8.",
         cvBtn: "تحميل الـ CV",
         contactBtn: "تحدث معي",
       },

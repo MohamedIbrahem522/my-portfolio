@@ -11,14 +11,14 @@ const cairo = Cairo({
 
 // بيانات الموقع (SEO)
 const siteUrl = "https://my-portfolio-gamma-five-35.vercel.app";
-const shareTitle = "Mohamed Ibrahem | Full-Stack Developer (React & Node.js)";
+const shareTitle = "Mohamed Ibrahem | Junior Backend / Full-Stack Developer (Node.js)";
 const shareDescription =
-  "Portfolio of Mohamed Ibrahem, full-stack developer: React and Node.js web apps, REST APIs with Express and MongoDB, and a YOLOv8 real-time object detection project.";
+  "Portfolio of Mohamed Ibrahem, junior backend and full-stack developer: Node.js, TypeScript, REST APIs and MongoDB, with a live client e-commerce store and a YOLOv8 object detection graduation project.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Mohamed Ibrahem | Portfolio",
-  description: "Full Stack Developer & AI & Computer Vision Explorer",
+  title: "Mohamed Ibrahem | Junior Backend / Full-Stack Developer",
+  description: "Junior backend and full-stack developer: Node.js, TypeScript, REST APIs and MongoDB. Live projects include a client e-commerce store; graduation project in real-time object detection with YOLOv8.",
   icons: {
     icon: "/icon.png?v=1",
     shortcut: "/icon.png?v=1",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         type: "image/png",
-        alt: "Mohamed Ibrahem — Full-Stack Developer (React & Node.js)",
+        alt: "Mohamed Ibrahem — Junior Backend / Full-Stack Developer (Node.js)",
       },
     ],
   },
