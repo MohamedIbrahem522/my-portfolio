@@ -44,7 +44,12 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/book-store-03-offers.webp", caption: "Weekend offers banner and the new arrivals heading" },
           { src: "/imges/book-store-04-mobile.webp", caption: "Home page on a phone, 390px wide" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/Eduford-project", title: "Eduford Portal", category: "E-Learning Portal", tech: ["HTML", "CSS", "Bootstrap", "JS"], icon: <School size={22} />, desc: "Modern educational platform with responsive design and interactive dynamic content." }
+        { repo: "https://github.com/MohamedIbrahem522/Eduford-project", live: "https://eduford-project-phi.vercel.app/", liveLabel: "Live demo", title: "Eduford University Page", category: "Static Landing Page", tech: ["HTML", "CSS", "Bootstrap 5"], icon: <School size={22} />, desc: "Single-page university site built with Bootstrap 5: full-bleed hero, three course cards, campus and facilities sections, testimonials and a contact form. Front-end only, and most section copy is still placeholder text." , shots: [
+          { src: "/imges/eduford-01-home.webp", caption: "Home hero: full-bleed campus photo and the main call to action" },
+          { src: "/imges/eduford-02-courses.webp", caption: "Courses We Offer: three course cards" },
+          { src: "/imges/eduford-03-campus.webp", caption: "Our Global Campus photo band" },
+          { src: "/imges/eduford-04-mobile.webp", caption: "Home page on a phone, 390px wide" }
+        ], }
       ]
     },
     ar: {
@@ -73,7 +78,12 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/book-store-03-offers.webp", caption: "بانر عرض الأسبوع وعنوان وصل حديثاً" },
           { src: "/imges/book-store-04-mobile.webp", caption: "الصفحة الرئيسية على الموبايل بعرض 390 بكسل" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/Eduford-project", title: "بوابة Eduford التعليمية", category: "منصات التعليم الذكي", tech: ["HTML", "CSS", "Bootstrap", "JS"], icon: <School size={22} />, desc: "تطبيق ويب متجاوب تم تطويره بمحتوى ديناميكي وميزات تفاعلية متطورة." }
+        { repo: "https://github.com/MohamedIbrahem522/Eduford-project", live: "https://eduford-project-phi.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "بوابة Eduford الجامعية", category: "صفحة تعريفية ثابتة", tech: ["HTML", "CSS", "Bootstrap 5"], icon: <School size={22} />, desc: "صفحة تعريفية لجامعة مبنية بـ Bootstrap 5: بانر بصورة الحرم، وثلاث بطاقات للكورسات، وأقسام الحرم والمرافق وآراء الطلبة، ونموذج تواصل. واجهة فقط، وأغلب النصوص لسه تجريبية." , shots: [
+          { src: "/imges/eduford-01-home.webp", caption: "الصفحة الرئيسية: صورة الحرم وبانر البداية" },
+          { src: "/imges/eduford-02-courses.webp", caption: "قسم الكورسات: ثلاث بطاقات" },
+          { src: "/imges/eduford-03-campus.webp", caption: "قسم الحرم الجامعي العالمي" },
+          { src: "/imges/eduford-04-mobile.webp", caption: "الصفحة الرئيسية على الموبايل بعرض 390 بكسل" }
+        ], }
       ]
     }
   };
