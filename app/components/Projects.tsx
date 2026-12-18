@@ -43,17 +43,17 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/bazaar-01-root.webp", caption: "GET / on a local run: the API's health banner" },
           { src: "/imges/bazaar-02-categories.webp", caption: "GET /api/categories against a local MongoDB, with three sample categories inserted for the screenshot" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/mo-movie", live: "https://mo-movie.vercel.app/", liveLabel: "Live demo", title: "MO Movie Hub", category: "Movie Discovery App", tech: ["Next.js 14", "Tailwind CSS", "TMDB API"], icon: <Film size={22} />, desc: "Movie discovery app on Next.js 14: trending and top-rated lists, live search and a detail page for every film, all fed by the TMDB API, with a dark mode toggle." , shots: [
-          { src: "/imges/movie-01-home.webp", caption: "Home: trending films from the TMDB API" },
-          { src: "/imges/movie-02-detail.webp", caption: "Film detail page: poster, overview, release date, rating" },
-          { src: "/imges/movie-03-search.webp", caption: "Search results for \"batman\"" },
-          { src: "/imges/movie-04-mobile.webp", caption: "Home page on a phone, 390px wide" }
+        { repo: "https://github.com/MohamedIbrahem522/mo-movie", live: "https://mo-movie.vercel.app/", liveLabel: "Live demo", title: "MO Movie", category: "Arabic Streaming UI", tech: ["Next.js", "Tailwind CSS", "TMDB API"], icon: <Film size={22} />, desc: "Arabic-first, right-to-left streaming browser built on the TMDB API: a featured hero, weekly trending rows, film pages with cast, runtime and budget, search in Arabic or English, and a watchlist you keep in the browser. Browsing only, with no playback." , shots: [
+          { src: "/imges/movie-ar-01-home.webp", caption: "Home: featured film hero and the weekly trending row" },
+          { src: "/imges/movie-ar-02-film.webp", caption: "Film page: synopsis, cast and the details card" },
+          { src: "/imges/movie-ar-03-search.webp", caption: "Search results for \"حرب\", 20 films on the first page" },
+          { src: "/imges/movie-ar-04-mobile.webp", caption: "Home on a phone, 390px wide" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/Book-Store", live: "https://book-store-7gck.vercel.app/", liveLabel: "Live demo", title: "Book Store", category: "Static Storefront", tech: ["HTML", "CSS", "JavaScript"], icon: <Rocket size={22} />, desc: "Static bookshop front end in plain HTML, CSS and JavaScript: rotating hero slider, an 11-book grid with a working browser cart, plus offers and new-arrivals sections. No backend. Checkout is a demo alert." , shots: [
-          { src: "/imges/book-store-01-home.webp", caption: "Home hero with the rotating book slider" },
-          { src: "/imges/book-store-02-features.webp", caption: "Features grid: 11 books with prices and add to cart" },
-          { src: "/imges/book-store-03-offers.webp", caption: "Weekend offers banner and the new arrivals heading" },
-          { src: "/imges/book-store-04-mobile.webp", caption: "Home page on a phone, 390px wide" }
+        { repo: "https://github.com/MohamedIbrahem522/Book-Store", live: "https://book-store-7gck.vercel.app/", liveLabel: "Live demo", title: "Book Store", category: "Arabic Bookshop", tech: ["HTML", "CSS", "JavaScript"], icon: <Rocket size={22} />, desc: "Arabic-first bookshop: a featured pick with discount pricing, a 26-book catalogue with category and price filters, a book page with stock and add-to-cart, a cart that persists in the browser, and a light and dark theme. Static front end, no backend." , shots: [
+          { src: "/imges/book-ar-01-home.webp", caption: "Home: the featured book and this week's offers" },
+          { src: "/imges/book-ar-02-catalogue.webp", caption: "Catalogue: all 26 books with category filters" },
+          { src: "/imges/book-ar-03-book.webp", caption: "Book page: price, stock and add to cart" },
+          { src: "/imges/book-ar-04-dark.webp", caption: "The same home page in the dark theme" }
         ], },
         { repo: "https://github.com/MohamedIbrahem522/Eduford-project", live: "https://eduford-project-phi.vercel.app/", liveLabel: "Live demo", title: "Eduford University Page", category: "Static Landing Page", tech: ["HTML", "CSS", "Bootstrap 5"], icon: <School size={22} />, desc: "Single-page university site built with Bootstrap 5: full-bleed hero, three course cards, campus and facilities sections, testimonials and a contact form. Front-end only, and most section copy is still placeholder text." , shots: [
           { src: "/imges/eduford-01-home.webp", caption: "Home hero: full-bleed campus photo and the main call to action" },
@@ -88,17 +88,17 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/bazaar-01-root.webp", caption: "استجابة GET / من تشغيل محلي: رسالة تعريف الـ API" },
           { src: "/imges/bazaar-02-categories.webp", caption: "استجابة /api/categories من MongoDB محلي، مع ثلاثة أقسام تجريبية أُدخلت للتصوير" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/mo-movie", live: "https://mo-movie.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "منصة MO Movie", category: "تطبيق اكتشاف أفلام", tech: ["Next.js 14", "Tailwind CSS", "TMDB API"], icon: <Film size={22} />, desc: "تطبيق لاكتشاف الأفلام مبني على Next.js 14: قوائم الأكثر رواجًا والأعلى تقييمًا، بحث مباشر، وصفحة تفاصيل لكل فيلم، والبيانات كلها من TMDB API، مع وضع ليلي." , shots: [
-          { src: "/imges/movie-01-home.webp", caption: "الرئيسية: الأفلام الرائجة من TMDB" },
-          { src: "/imges/movie-02-detail.webp", caption: "صفحة الفيلم: البوستر والملخص وتاريخ الإصدار والتقييم" },
-          { src: "/imges/movie-03-search.webp", caption: "نتائج البحث عن batman" },
-          { src: "/imges/movie-04-mobile.webp", caption: "الصفحة الرئيسية على الموبايل بعرض 390 بكسل" }
+        { repo: "https://github.com/MohamedIbrahem522/mo-movie", live: "https://mo-movie.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "منصة MO Movie", category: "واجهة بث عربية", tech: ["Next.js", "Tailwind CSS", "TMDB API"], icon: <Film size={22} />, desc: "متصفح أفلام عربي بالكامل من اليمين لليسار مبني على TMDB: بانر لفيلم مميز، وقوائم الأكثر رواجًا، وصفحة فيلم فيها طاقم التمثيل والمدة والميزانية، وبحث بالعربية أو الإنجليزية، وقائمة مشاهدة محفوظة في المتصفح. للاستعراض فقط، بدون تشغيل." , shots: [
+          { src: "/imges/movie-ar-01-home.webp", caption: "الرئيسية: بانر الفيلم المميز وقائمة الأكثر رواجًا" },
+          { src: "/imges/movie-ar-02-film.webp", caption: "صفحة الفيلم: القصة وطاقم التمثيل وبطاقة التفاصيل" },
+          { src: "/imges/movie-ar-03-search.webp", caption: "نتائج البحث عن «حرب»: 20 فيلمًا في الصفحة الأولى" },
+          { src: "/imges/movie-ar-04-mobile.webp", caption: "الرئيسية على الموبايل بعرض 390 بكسل" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/Book-Store", live: "https://book-store-7gck.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "متجر الكتب Book Store", category: "واجهة متجر ثابتة", tech: ["HTML", "CSS", "JavaScript"], icon: <Rocket size={22} />, desc: "واجهة متجر كتب ثابتة بـ HTML وCSS وJavaScript: سلايدر متحرك في الصفحة الرئيسية، وشبكة 11 كتاباً، وسلة شراء تعمل على المتصفح، مع قسمي العروض والوصل حديثاً. بدون سيرفر، والدفع مجرد تنبيه تجريبي." , shots: [
-          { src: "/imges/book-store-01-home.webp", caption: "الصفحة الرئيسية مع سلايدر الكتب المتحرك" },
-          { src: "/imges/book-store-02-features.webp", caption: "شبكة الكتب: 11 كتاباً بالأسعار وزر أضف للسلة" },
-          { src: "/imges/book-store-03-offers.webp", caption: "بانر عرض الأسبوع وعنوان وصل حديثاً" },
-          { src: "/imges/book-store-04-mobile.webp", caption: "الصفحة الرئيسية على الموبايل بعرض 390 بكسل" }
+        { repo: "https://github.com/MohamedIbrahem522/Book-Store", live: "https://book-store-7gck.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "متجر الكتب Book Store", category: "مكتبة عربية", tech: ["HTML", "CSS", "JavaScript"], icon: <Rocket size={22} />, desc: "مكتبة عربية: كتاب مميز بخصم، وفهرس فيه 26 كتابًا مع فلاتر للأقسام والسعر، وصفحة كتاب فيها المخزون والشراء، وسلة محفوظة في المتصفح، ووضع نهاري وليلي. واجهة ثابتة بدون خادم." , shots: [
+          { src: "/imges/book-ar-01-home.webp", caption: "الرئيسية: الكتاب المميز وعروض الأسبوع" },
+          { src: "/imges/book-ar-02-catalogue.webp", caption: "كل الكتب: 26 كتابًا مع فلاتر الأقسام" },
+          { src: "/imges/book-ar-03-book.webp", caption: "صفحة كتاب: السعر والمخزون والشراء" },
+          { src: "/imges/book-ar-04-dark.webp", caption: "نفس الرئيسية في الوضع الليلي" }
         ], },
         { repo: "https://github.com/MohamedIbrahem522/Eduford-project", live: "https://eduford-project-phi.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "بوابة Eduford الجامعية", category: "صفحة تعريفية ثابتة", tech: ["HTML", "CSS", "Bootstrap 5"], icon: <School size={22} />, desc: "صفحة تعريفية لجامعة مبنية بـ Bootstrap 5: بانر بصورة الحرم، وثلاث بطاقات للكورسات، وأقسام الحرم والمرافق وآراء الطلبة، ونموذج تواصل. واجهة فقط، وأغلب النصوص لسه تجريبية." , shots: [
           { src: "/imges/eduford-01-home.webp", caption: "الصفحة الرئيسية: صورة الحرم وبانر البداية" },
