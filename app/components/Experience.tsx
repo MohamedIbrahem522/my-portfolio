@@ -18,7 +18,7 @@ const Experience = ({ lang }: { lang: Lang }) => {
             <div>
               <h3 className="font-bold text-lg leading-snug">{it.title}</h3>
               {it.subtitle && <p className="text-sm text-muted">{it.subtitle}</p>}
-              <p className="mt-2 text-[15px] text-muted">{it.desc}</p>
+              {it.desc && <p className="mt-2 text-[15px] text-muted">{it.desc}</p>}
             </div>
           </li>
         ))}
