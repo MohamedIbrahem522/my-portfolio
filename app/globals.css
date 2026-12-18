@@ -30,3 +30,8 @@
     font-family: var(--font-cairo);
   }
 }
+
+/* Keep anchors and focused inputs clear of the floating navbar */
+html { scroll-padding-top: 7rem; }
+section[id] { scroll-margin-top: 6rem; }
+input, textarea, select { scroll-margin-top: 9rem; scroll-margin-bottom: 3rem; }
