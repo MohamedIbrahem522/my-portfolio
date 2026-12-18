@@ -38,7 +38,12 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
         { repo: "https://github.com/MohamedIbrahem522/GradProjectYOLOv8-ArEn", title: "Graduation Project (YOLOv8)", category: "Computer Vision", tech: ["Python", "YOLOv8", "OpenCV"], icon: <GraduationCap size={22} />, desc: "Real-time object detection app with Arabic translations for class names. Graduation project graded Excellent." },
         { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar E-Commerce API", category: "Full-Stack Solution", tech: ["Node.js", "Express.js", "MongoDB"], icon: <Layers size={22} />, desc: "E-commerce backend API built with Node.js, Express and MongoDB (category module)." },
         { repo: "https://github.com/MohamedIbrahem522/MoMovie", title: "MO Movie Hub", category: "Modern Web App", tech: ["Next.js", "Tailwind CSS", "API"], icon: <Film size={22} />, desc: "Cinematic dashboard with real-time data fetching and optimized user journey." },
-        { repo: "https://github.com/MohamedIbrahem522/Book-Store", title: "Digital Book Store", category: "System Logic", tech: ["HTML", "CSS", "Bootstrap", "Email.js"], icon: <Rocket size={22} />, desc: "Interactive bookstore with purchasing workflows and automated email notifications." },
+        { repo: "https://github.com/MohamedIbrahem522/Book-Store", live: "https://book-store-7gck.vercel.app/", liveLabel: "Live demo", title: "Book Store", category: "Static Storefront", tech: ["HTML", "CSS", "JavaScript"], icon: <Rocket size={22} />, desc: "Static bookshop front end in plain HTML, CSS and JavaScript: rotating hero slider, an 11-book grid with a working browser cart, plus offers and new-arrivals sections. No backend. Checkout is a demo alert." , shots: [
+          { src: "/imges/book-store-01-home.webp", caption: "Home hero with the rotating book slider" },
+          { src: "/imges/book-store-02-features.webp", caption: "Features grid: 11 books with prices and add to cart" },
+          { src: "/imges/book-store-03-offers.webp", caption: "Weekend offers banner and the new arrivals heading" },
+          { src: "/imges/book-store-04-mobile.webp", caption: "Home page on a phone, 390px wide" }
+        ], },
         { repo: "https://github.com/MohamedIbrahem522/Eduford-project", title: "Eduford Portal", category: "E-Learning Portal", tech: ["HTML", "CSS", "Bootstrap", "JS"], icon: <School size={22} />, desc: "Modern educational platform with responsive design and interactive dynamic content." }
       ]
     },
@@ -62,7 +67,12 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
         { repo: "https://github.com/MohamedIbrahem522/GradProjectYOLOv8-ArEn", title: "مشروع التخرج (YOLOv8)", category: "رؤية حاسوبية", tech: ["Python", "YOLOv8", "OpenCV"], icon: <GraduationCap size={22} />, desc: "تطبيق للكشف عن الأشياء في الوقت الفعلي مع ترجمة عربية. تقدير مشروع التخرج: امتياز." },
         { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar (API لمتجر إلكتروني)", category: "حلول برمجية متكاملة", tech: ["Node.js", "Express.js", "MongoDB"], icon: <Layers size={22} />, desc: "واجهة برمجية (API) خلفية لمتجر إلكتروني مبنية بالتقنيات التالية: Node.js، Express، MongoDB (وحدة التصنيفات)." },
         { repo: "https://github.com/MohamedIbrahem522/MoMovie", title: "منصة MO Movie", category: "تطبيقات الويب الحديثة", tech: ["Next.js", "Tailwind CSS", "API"], icon: <Film size={22} />, desc: "مجمع بيانات سينمائي يوفر تجربة استكشاف سلسة واحترافية لعشاق الأفلام." },
-        { repo: "https://github.com/MohamedIbrahem522/Book-Store", title: "متجر الكتب الرقمي", category: "أنظمة الأتمتة", tech: ["HTML", "CSS", "Bootstrap", "Email.js"], icon: <Rocket size={22} />, desc: "متجر إلكتروني متكامل يدعم عمليات شراء والمراسلة الفورية مع المستخدمين." },
+        { repo: "https://github.com/MohamedIbrahem522/Book-Store", live: "https://book-store-7gck.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "متجر الكتب Book Store", category: "واجهة متجر ثابتة", tech: ["HTML", "CSS", "JavaScript"], icon: <Rocket size={22} />, desc: "واجهة متجر كتب ثابتة بـ HTML وCSS وJavaScript: سلايدر متحرك في الصفحة الرئيسية، وشبكة 11 كتاباً، وسلة شراء تعمل على المتصفح، مع قسمي العروض والوصل حديثاً. بدون سيرفر، والدفع مجرد تنبيه تجريبي." , shots: [
+          { src: "/imges/book-store-01-home.webp", caption: "الصفحة الرئيسية مع سلايدر الكتب المتحرك" },
+          { src: "/imges/book-store-02-features.webp", caption: "شبكة الكتب: 11 كتاباً بالأسعار وزر أضف للسلة" },
+          { src: "/imges/book-store-03-offers.webp", caption: "بانر عرض الأسبوع وعنوان وصل حديثاً" },
+          { src: "/imges/book-store-04-mobile.webp", caption: "الصفحة الرئيسية على الموبايل بعرض 390 بكسل" }
+        ], },
         { repo: "https://github.com/MohamedIbrahem522/Eduford-project", title: "بوابة Eduford التعليمية", category: "منصات التعليم الذكي", tech: ["HTML", "CSS", "Bootstrap", "JS"], icon: <School size={22} />, desc: "تطبيق ويب متجاوب تم تطويره بمحتوى ديناميكي وميزات تفاعلية متطورة." }
       ]
     }
