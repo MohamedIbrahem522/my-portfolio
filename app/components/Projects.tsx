@@ -1,7 +1,7 @@
 "use client";
 import React, { useState, useRef } from "react";
 import { motion } from "framer-motion";
-import { Github, GraduationCap, Layers, ShoppingBag, Code2, Film, Rocket, School, ExternalLink } from "lucide-react";
+import { Github, GraduationCap, Layers, ShoppingBag, Code2, Film, Rocket, ExternalLink } from "lucide-react";
 
 // Card copy keeps only claims the linked repos support (review 2026-12-17).
 const Projects = ({ lang }: { lang: "ar" | "en" }) => {
@@ -55,12 +55,6 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/book-ar-03-book.webp", caption: "Book page: price, stock and add to cart" },
           { src: "/imges/book-ar-04-dark.webp", caption: "The same home page in the dark theme" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/Eduford-project", live: "https://eduford-project-phi.vercel.app/", liveLabel: "Live demo", title: "Eduford University Page", category: "Static Landing Page", tech: ["HTML", "CSS", "Bootstrap 5"], icon: <School size={22} />, desc: "Single-page university site built with Bootstrap 5: full-bleed hero, three course cards, campus and facilities sections, testimonials and a contact form. Front-end only, and most section copy is still placeholder text." , shots: [
-          { src: "/imges/eduford-01-home.webp", caption: "Home hero: full-bleed campus photo and the main call to action" },
-          { src: "/imges/eduford-02-courses.webp", caption: "Courses We Offer: three course cards" },
-          { src: "/imges/eduford-03-campus.webp", caption: "Our Global Campus photo band" },
-          { src: "/imges/eduford-04-mobile.webp", caption: "Home page on a phone, 390px wide" }
-        ], }
       ]
     },
     ar: {
@@ -100,12 +94,6 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/book-ar-03-book.webp", caption: "صفحة كتاب: السعر والمخزون والشراء" },
           { src: "/imges/book-ar-04-dark.webp", caption: "نفس الرئيسية في الوضع الليلي" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/Eduford-project", live: "https://eduford-project-phi.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "بوابة Eduford الجامعية", category: "صفحة تعريفية ثابتة", tech: ["HTML", "CSS", "Bootstrap 5"], icon: <School size={22} />, desc: "صفحة تعريفية لجامعة مبنية بـ Bootstrap 5: بانر بصورة الحرم، وثلاث بطاقات للكورسات، وأقسام الحرم والمرافق وآراء الطلبة، ونموذج تواصل. واجهة فقط، وأغلب النصوص لسه تجريبية." , shots: [
-          { src: "/imges/eduford-01-home.webp", caption: "الصفحة الرئيسية: صورة الحرم وبانر البداية" },
-          { src: "/imges/eduford-02-courses.webp", caption: "قسم الكورسات: ثلاث بطاقات" },
-          { src: "/imges/eduford-03-campus.webp", caption: "قسم الحرم الجامعي العالمي" },
-          { src: "/imges/eduford-04-mobile.webp", caption: "الصفحة الرئيسية على الموبايل بعرض 390 بكسل" }
-        ], }
       ]
     }
   };
