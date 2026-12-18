@@ -35,7 +35,10 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/pc-store-03-product-mobile-ar.png", caption: "Product page on a phone: price, stock and add to cart" },
           { src: "/imges/pc-store-04-home-en.png", caption: "Same home page after switching the language to English (LTR)" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/GradProjectYOLOv8-ArEn", title: "Graduation Project (YOLOv8)", category: "Computer Vision", tech: ["Python", "YOLOv8", "OpenCV"], icon: <GraduationCap size={22} />, desc: "Real-time object detection app with Arabic translations for class names. Graduation project graded Excellent." },
+        { repo: "https://github.com/MohamedIbrahem522/GradProjectYOLOv8-ArEn", title: "Graduation Project (YOLOv8)", category: "Computer Vision API", tech: ["Python", "FastAPI", "YOLOv8", "PyTorch"], icon: <GraduationCap size={22} />, desc: "FastAPI service, not a website: it takes an image, runs YOLOv8 detection on it and returns the class names (optionally translated to Arabic) plus the annotated image. No UI, so there is no live demo. Graduation project graded Excellent." , shots: [
+          { src: "/imges/yolo-01-docs.webp", caption: "Swagger UI from a local run: the single POST /predict endpoint" },
+          { src: "/imges/yolo-02-output.webp", caption: "Output of a real /predict call on a street photo: one bus and three people, boxes drawn by YOLOv8" }
+        ], },
         { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar E-Commerce API", category: "Full-Stack Solution", tech: ["Node.js", "Express.js", "MongoDB"], icon: <Layers size={22} />, desc: "E-commerce backend API built with Node.js, Express and MongoDB (category module)." },
         { repo: "https://github.com/MohamedIbrahem522/mo-movie", live: "https://mo-movie.vercel.app/", liveLabel: "Live demo", title: "MO Movie Hub", category: "Movie Discovery App", tech: ["Next.js 14", "Tailwind CSS", "TMDB API"], icon: <Film size={22} />, desc: "Movie discovery app on Next.js 14: trending and top-rated lists, live search and a detail page for every film, all fed by the TMDB API, with a dark mode toggle." , shots: [
           { src: "/imges/movie-01-home.webp", caption: "Home: trending films from the TMDB API" },
@@ -74,7 +77,10 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/pc-store-03-product-mobile-ar.png", caption: "صفحة المنتج على الموبايل: السعر والمخزون وأضف للسلة" },
           { src: "/imges/pc-store-04-home-en.png", caption: "نفس الصفحة الرئيسية بعد التبديل للإنجليزية (LTR)" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/GradProjectYOLOv8-ArEn", title: "مشروع التخرج (YOLOv8)", category: "رؤية حاسوبية", tech: ["Python", "YOLOv8", "OpenCV"], icon: <GraduationCap size={22} />, desc: "تطبيق للكشف عن الأشياء في الوقت الفعلي مع ترجمة عربية. تقدير مشروع التخرج: امتياز." },
+        { repo: "https://github.com/MohamedIbrahem522/GradProjectYOLOv8-ArEn", title: "مشروع التخرج (YOLOv8)", category: "واجهة برمجية لرؤية حاسوبية", tech: ["Python", "FastAPI", "YOLOv8", "PyTorch"], icon: <GraduationCap size={22} />, desc: "خدمة FastAPI وليست موقعًا: تستقبل صورة، تشغّل عليها كشف YOLOv8، وترجع أسماء الأصناف (مع إمكانية ترجمتها للعربية) والصورة نفسها بعد رسم المربعات. لا توجد واجهة، لذلك لا نسخة تجريبية مباشرة. تقدير مشروع التخرج: امتياز." , shots: [
+          { src: "/imges/yolo-01-docs.webp", caption: "واجهة Swagger من تشغيل محلي: نقطة النهاية الوحيدة POST /predict" },
+          { src: "/imges/yolo-02-output.webp", caption: "نتيجة نداء حقيقي لـ /predict على صورة شارع: أتوبيس وثلاثة أشخاص، والمربعات مرسومة بـ YOLOv8" }
+        ], },
         { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar (API لمتجر إلكتروني)", category: "حلول برمجية متكاملة", tech: ["Node.js", "Express.js", "MongoDB"], icon: <Layers size={22} />, desc: "واجهة برمجية (API) خلفية لمتجر إلكتروني مبنية بالتقنيات التالية: Node.js، Express، MongoDB (وحدة التصنيفات)." },
         { repo: "https://github.com/MohamedIbrahem522/mo-movie", live: "https://mo-movie.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "منصة MO Movie", category: "تطبيق اكتشاف أفلام", tech: ["Next.js 14", "Tailwind CSS", "TMDB API"], icon: <Film size={22} />, desc: "تطبيق لاكتشاف الأفلام مبني على Next.js 14: قوائم الأكثر رواجًا والأعلى تقييمًا، بحث مباشر، وصفحة تفاصيل لكل فيلم، والبيانات كلها من TMDB API، مع وضع ليلي." , shots: [
           { src: "/imges/movie-01-home.webp", caption: "الرئيسية: الأفلام الرائجة من TMDB" },
