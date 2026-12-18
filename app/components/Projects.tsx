@@ -29,7 +29,7 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/shop-from-dubai-03-product.webp", caption: "Product detail with price, gallery and WhatsApp purchase" },
           { src: "/imges/shop-from-dubai-04-contact.webp", caption: "Order and contact: WhatsApp checkout and message form" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/PC-Store", live: "https://pc-store-six-peach.vercel.app/", liveLabel: "Live demo", title: "PC-Store", category: "Storefront Demo", tech: ["React.js", "JavaScript", "CSS", "Arabic / English (RTL)"], icon: <Code2 size={22} />, desc: "Bilingual computer-parts storefront built with React: 83 products, full Arabic RTL layout with an EN switch, category browsing and product pages. Demo only. No real orders or payments." , shots: [
+        { repo: "https://github.com/MohamedIbrahem522/PC-Store", live: "https://pc-store-six-peach.vercel.app/", liveLabel: "Live demo", title: "PC-Store", category: "Storefront Demo", tech: ["React 18", "React Router", "MUI", "Arabic / English (RTL)"], icon: <Code2 size={22} />, desc: "Bilingual computer-parts storefront built with React: 83 products, full Arabic RTL layout with an EN switch, category browsing and product pages. Demo only. No real orders or payments." , shots: [
           { src: "/imges/cover-pc.webp", caption: "Home page in Arabic RTL: category bar, today's deals and category browsing" },
           { src: "/imges/pc-store-02-catalogue-ar.webp", caption: "Catalogue: all 83 parts with search plus category and brand filters" },
           { src: "/imges/pc-store-03-product-mobile-ar.webp", caption: "Product page on a phone: price, stock and add to cart" },
@@ -68,7 +68,7 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/shop-from-dubai-03-product.webp", caption: "تفاصيل المنتج: السعر والمعرض والشراء عبر واتساب" },
           { src: "/imges/shop-from-dubai-04-contact.webp", caption: "الطلب والتواصل: الشراء عبر واتساب ونموذج المراسلة" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/PC-Store", live: "https://pc-store-six-peach.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "متجر الحاسوب PC-Store", category: "واجهة متجر (ديمو)", tech: ["React.js", "JavaScript", "CSS", "عربي / إنجليزي (RTL)"], icon: <Code2 size={22} />, desc: "واجهة متجر أجهزة كمبيوتر ثنائية اللغة (عربي RTL وإنجليزي) مبنية بـ React: 83 منتجاً، تصفح بالأقسام وصفحات منتجات. للعرض فقط، لا توجد طلبات أو مدفوعات حقيقية." , shots: [
+        { repo: "https://github.com/MohamedIbrahem522/PC-Store", live: "https://pc-store-six-peach.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "متجر الحاسوب PC-Store", category: "واجهة متجر (ديمو)", tech: ["React 18", "React Router", "MUI", "عربي / إنجليزي (RTL)"], icon: <Code2 size={22} />, desc: "واجهة متجر أجهزة كمبيوتر ثنائية اللغة (عربي RTL وإنجليزي) مبنية بـ React: 83 منتجاً، تصفح بالأقسام وصفحات منتجات. للعرض فقط، لا توجد طلبات أو مدفوعات حقيقية." , shots: [
           { src: "/imges/cover-pc.webp", caption: "الصفحة الرئيسية بواجهة عربية (RTL): شريط الأقسام وعروض النهارده وتصفح الأقسام" },
           { src: "/imges/pc-store-02-catalogue-ar.webp", caption: "الكتالوج: كل الـ83 قطعة مع بحث وفلترة بالقسم والماركة" },
           { src: "/imges/pc-store-03-product-mobile-ar.webp", caption: "صفحة المنتج على الموبايل: السعر والمخزون وأضف للسلة" },

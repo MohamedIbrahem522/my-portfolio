@@ -24,26 +24,28 @@ const Experience = ({ lang }: { lang: "ar" | "en" }) => {
   const data = {
     en: {
       tag: "MY JOURNEY",
-      title: "Education &",
-      highlight: "Experience",
+      title: "Experience &",
+      highlight: "Education",
       items: [
+        { title: "Freelance Full-Stack Developer", subtitle: "Self-employed", date: "Dec 2025 - Present", desc: "Built and still maintain the backend of Shop From Dubai, a live Arabic (RTL) e-commerce store: Node.js, Express and MongoDB Atlas, JWT admin authentication, products, categories and reviews. Owns the service in production, from API and database to hosting.", icon: <Briefcase size={16} /> },
+        { title: "Node.js Instructor and Core Team Member", subtitle: "GDSC, Damanhour University", date: "2023 - 2024", desc: "Delivered Node.js and backend workshops to 50+ students through Google Developer Student Clubs, covering REST API concepts and database work. Supported community tech events and supervised student projects.", icon: <Users size={16} /> },
         { title: "Bachelor of Computer Science", subtitle: "Higher Technological Institute (HTI)", date: "2020 - May 2024", desc: "Comprehensive study covering software development, algorithms, data structures, database management, computer architecture, operating systems, networking, and cybersecurity.", icon: <GraduationCap size={16} /> },
         { title: "Front-End Development Diploma", subtitle: "Route Academy", date: "Jun 2022 - Oct 2022", desc: "Focus: Modern front-end technologies, responsive design, user interface optimization, and web performance enhancements.", icon: <Code size={16} /> },
         { title: "Back-End Development Diploma", subtitle: "Route Academy", date: "May 2023 - Sep 2023", desc: "Focus: Server-side development, API design and implementation, database management, and backend architecture.", icon: <Server size={16} /> },
-        { title: "Summer Internship (Front-End)", subtitle: "ITI, Egypt", date: "Aug 2024 - Sep 2024", desc: "Worked on developing and optimizing front-end features for web applications, including designing and styling user interfaces, improving performance, and enhancing user experience.", icon: <Briefcase size={16} /> },
-        { title: "Node.js Instructor", subtitle: "GDSC Damanhour University", date: "2023 - 2024", desc: "Delivered Node.js workshops and backend basics, introduced REST APIs and backend concepts, and mentored students during technical sessions.", icon: <Users size={16} /> }
+        { title: "Summer Internship (Front-End)", subtitle: "ITI, Egypt", date: "Aug 2024 - Sep 2024", desc: "Worked on developing and optimizing front-end features for web applications, including designing and styling user interfaces, improving performance, and enhancing user experience.", icon: <Briefcase size={16} /> }
       ]
     },
     ar: {
       tag: "مسيرتي",
-      title: "التعليم و",
-      highlight: "الخبرة",
+      title: "الخبرة و",
+      highlight: "التعليم",
       items: [
+        { title: "مطور Full-Stack مستقل (Freelance)", subtitle: "عمل حر", date: "ديسمبر 2025 - الآن", desc: "بنيت وما زلت أصون الـ Backend الخاص بـ Shop From Dubai، متجر إلكتروني عربي (RTL) شغال فعلاً: Node.js وExpress وMongoDB Atlas، مصادقة JWT للأدمن، المنتجات والتصنيفات والتقييمات. مسؤول عن الخدمة في الإنتاج، من الـ API وقاعدة البيانات للاستضافة.", icon: <Briefcase size={16} /> },
+        { title: "مدرب Node.js وعضو الفريق الأساسي", subtitle: "GDSC، جامعة دمنهور", date: "2023 - 2024", desc: "قدمت ورش Node.js والـ Backend لأكثر من 50 طالباً عبر Google Developer Student Clubs، وغطت مفاهيم REST API وقواعد البيانات. ساندت فعاليات المجتمع التقنية وأشرفت على مشاريع الطلبة.", icon: <Users size={16} /> },
         { title: "بكالوريوس علوم الحاسب", subtitle: "المعهد التكنولوجي العالي (HTI)", date: "2020 - مايو 2024", desc: "دراسة شاملة تغطي تطوير البرمجيات، الخوارزميات، هياكل البيانات، إدارة قواعد البيانات، هندسة الحاسوب، أنظمة التشغيل، الشبكات، والأمن السيبراني.", icon: <GraduationCap size={16} /> },
         { title: "دبلومة تطوير الواجهات الأمامية", subtitle: "أكاديمية Route", date: "يونيو 2022 - أكتوبر 2022", desc: "التركيز على تقنيات الواجهات الأمامية الحديثة، التصميم المتجاوب، تحسين واجهة المستخدم، وتعزيز أداء الويب.", icon: <Code size={16} /> },
         { title: "دبلومة تطوير الأنظمة الخلفية", subtitle: "أكاديمية Route", date: "مايو 2023 - سبتمبر 2023", desc: "التركيز على تطوير جانب الخادم، تصميم وتنفيذ الـ APIs، إدارة قواعد البيانات، وهندسة الأنظمة الخلفية.", icon: <Server size={16} /> },
-        { title: "تدريب صيفي في تطوير الواجهات", subtitle: "ITI، مصر", date: "أغسطس 2024 - سبتمبر 2024", desc: "العمل على تطوير وتحسين ميزات الواجهة الأمامية لتطبيقات الويب، بما في ذلك تصميم وتنسيق واجهات المستخدم، وتحسين الأداء، وتعزيز تجربة المستخدم.", icon: <Briefcase size={16} /> },
-        { title: "مدرب Node.js", subtitle: "GDSC جامعة دمنهور", date: "2023 - 2024", desc: "تقديم ورش عمل Node.js وأساسيات الأنظمة الخلفية، والتعريف بمفاهيم REST APIs وتوجيه الطلاب خلال الجلسات التقنية.", icon: <Users size={16} /> }
+        { title: "تدريب صيفي في تطوير الواجهات", subtitle: "ITI، مصر", date: "أغسطس 2024 - سبتمبر 2024", desc: "العمل على تطوير وتحسين ميزات الواجهة الأمامية لتطبيقات الويب، بما في ذلك تصميم وتنسيق واجهات المستخدم، وتحسين الأداء، وتعزيز تجربة المستخدم.", icon: <Briefcase size={16} /> }
       ]
     }
   };

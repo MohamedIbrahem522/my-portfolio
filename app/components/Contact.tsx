@@ -44,7 +44,7 @@ const Contact = ({ lang }: { lang: "ar" | "en" }) => {
         { icon: <Phone size={18} />, label: "Phone", value: "+201228989799", link: "tel:+201228989799" },
         { icon: <MapPin size={18} />, label: "Location", value: "Egypt, Zagazig", link: "https://www.google.com/maps/search/?api=1&query=Zagazig,Egypt" },
       ],
-      form: { name: "Full Name", phone: "Phone Number", msg: "Message", btn: "Send to WhatsApp" }
+      form: { name: "Full Name", phone: "Phone Number", msg: "Message", btn: "Send to WhatsApp", email: "Email me", or: "or send a WhatsApp message" }
     },
     ar: {
       tag: "هل أنت مستعد؟",
@@ -55,7 +55,7 @@ const Contact = ({ lang }: { lang: "ar" | "en" }) => {
         { icon: <Phone size={18} />, label: "الموبايل", value: "01228989799", link: "tel:+201228989799" },
         { icon: <MapPin size={18} />, label: "الموقع", value: "مصر، الزقازيق", link: "https://www.google.com/maps/search/?api=1&query=Zagazig,Egypt" },
       ],
-      form: { name: "الاسم بالكامل", phone: "رقم الهاتف", msg: "الرسالة", btn: "إرسال للواتساب" }
+      form: { name: "الاسم بالكامل", phone: "رقم الهاتف", msg: "الرسالة", btn: "إرسال للواتساب", email: "راسلني بالإيميل", or: "أو ابعت رسالة واتساب" }
     }
   }[lang];
 
@@ -96,7 +96,7 @@ const Contact = ({ lang }: { lang: "ar" | "en" }) => {
 
             <div className="flex gap-4 pt-6 justify-center md:justify-start">
               {[
-                { icon: <Linkedin size={20} />, link: "https://www.linkedin.com/in/mohamed-ibrahem-63446322a" },
+                { icon: <Linkedin size={20} />, link: "https://www.linkedin.com/in/mohamed-ibrahem-eg" },
                 { icon: <Github size={20} />, link: "https://github.com/MohamedIbrahem522" },
                 { icon: <MessageSquare size={20} />, link: "https://wa.me/201228989799" }
               ].map((social, i) => (
@@ -119,6 +119,10 @@ const Contact = ({ lang }: { lang: "ar" | "en" }) => {
             <div className="absolute inset-[-1000%] animate-[spin_5s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,#06b6d4_0%,#050505_25%,#06b6d4_50%,#050505_75%,#06b6d4_100%)] opacity-20 group-hover:opacity-100 transition-opacity"></div>
             
             <div className="relative bg-[#0a0a0b]/90 backdrop-blur-md p-6 rounded-3xl border border-white/5">
+              <a href="mailto:moibrahem522@gmail.com" className="mb-5 w-full flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-[#06b6d4] text-black font-black text-sm hover:shadow-[0_0_25px_rgba(6,182,212,0.6)] transition-all">
+                <Mail size={16} /> {t.form.email}
+              </a>
+              <p className="mb-4 text-center text-[10px] text-gray-500 font-bold uppercase tracking-widest">{t.form.or}</p>
               <form onSubmit={handleWhatsAppSend} className="space-y-4 text-start">
                 <div className="flex flex-col gap-2">
                   <label className="text-[10px] text-gray-500 font-bold uppercase tracking-widest px-1">{t.form.name}</label>

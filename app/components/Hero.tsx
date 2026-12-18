@@ -42,7 +42,7 @@ const Hero = ({ lang, t, userData }: any) => {
               className={`font-bold text-lg sm:text-xl md:text-2xl lg:text-3xl tracking-wide font-cairo text-white animate-typing whitespace-nowrap overflow-hidden 
               ${isAr ? 'border-l-4 pl-2' : 'border-r-4 pr-2'} border-[#06b6d4]`}
             >
-              {isAr ? "مطور ويب متكامل | React & Node.js" : "Full Stack Developer | React & Node.js"}
+              {isAr ? "مطور باك إند وفل ستاك | Node.js" : "Junior Backend / Full-Stack | Node.js"}
             </p>
           </div>
 
