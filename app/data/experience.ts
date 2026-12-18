@@ -10,7 +10,8 @@ export const experienceData = {
       { title: "Bachelor of Computer Science", subtitle: "Higher Technological Institute (HTI)", date: "2020 - May 2024", desc: "Comprehensive study covering software development, algorithms, data structures, database management, computer architecture, operating systems, networking, and cybersecurity." },
       { title: "Front-End Development Diploma", subtitle: "Route Academy", date: "Jun 2022 - Oct 2022", desc: "Focus: Modern front-end technologies, responsive design, user interface optimization, and web performance enhancements." },
       { title: "Back-End Development Diploma", subtitle: "Route Academy", date: "May 2023 - Sep 2023", desc: "Focus: Server-side development, API design and implementation, database management, and backend architecture." },
-      { title: "Front-End Trainee", subtitle: "Information Technology Institute (ITI), Egypt", date: "2024", desc: "Front-end training at the Information Technology Institute (ITI), Egypt, in summer 2024." }
+      { title: "Front-End Trainee", subtitle: "Information Technology Institute (ITI), Egypt", date: "2024", desc: "Front-end training at the Information Technology Institute (ITI), Egypt, in summer 2024." },
+      { title: "IBM Web Developer Certificate", subtitle: "Coursera", date: "2025", desc: "" },
     ]
   },
   ar: {
@@ -24,7 +25,8 @@ export const experienceData = {
       { title: "بكالوريوس علوم الحاسب", subtitle: "المعهد التكنولوجي العالي (HTI)", date: "2020 - مايو 2024", desc: "دراسة شاملة تغطي تطوير البرمجيات، الخوارزميات، هياكل البيانات، إدارة قواعد البيانات، هندسة الحاسوب، أنظمة التشغيل، الشبكات، والأمن السيبراني." },
       { title: "دبلومة تطوير الواجهات الأمامية", subtitle: "أكاديمية Route", date: "يونيو 2022 - أكتوبر 2022", desc: "التركيز على تقنيات الواجهات الأمامية الحديثة، التصميم المتجاوب، تحسين واجهة المستخدم، وتعزيز أداء الويب." },
       { title: "دبلومة تطوير الأنظمة الخلفية", subtitle: "أكاديمية Route", date: "مايو 2023 - سبتمبر 2023", desc: "التركيز على تطوير جانب الخادم، تصميم وتنفيذ الـ APIs، إدارة قواعد البيانات، وهندسة الأنظمة الخلفية." },
-      { title: "متدرب Front-End", subtitle: "معهد تكنولوجيا المعلومات (ITI)، مصر", date: "2024", desc: "تدريب في تطوير الواجهات الأمامية بمعهد تكنولوجيا المعلومات (ITI) في مصر، صيف 2024." }
+      { title: "متدرب Front-End", subtitle: "معهد تكنولوجيا المعلومات (ITI)، مصر", date: "2024", desc: "تدريب في تطوير الواجهات الأمامية بمعهد تكنولوجيا المعلومات (ITI) في مصر، صيف 2024." },
+      { title: "شهادة IBM لتطوير الويب", subtitle: "Coursera", date: "2025", desc: "" },
     ]
   }
 };
