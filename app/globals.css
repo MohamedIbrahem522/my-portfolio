@@ -101,7 +101,7 @@ html[data-theme="light"] [class*="drop-shadow-["] { filter: none; }
 
 /* --- gradients --- */
 html[data-theme="light"] [class*="from-[#070708]"] {
-  background-image: linear-gradient(to top, #ffffff, rgba(255, 255, 255, 0.55), transparent);
+  background-image: linear-gradient(to top, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0) 34%);
 }
 html[data-theme="light"] [class*="from-[#050505]"] {
   background-image: linear-gradient(to right, #f1f5f9, transparent, #f1f5f9);
