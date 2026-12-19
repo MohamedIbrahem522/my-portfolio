@@ -10,6 +10,11 @@ import Experience from "./components/Experience";
 import Projects from "./components/Projects"; 
 import Contact from "./components/Contact";  
 
+const WA_LINK = {
+  ar: "https://wa.me/201228989799?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D9%85%D8%AD%D9%85%D8%AF%D8%8C+%D8%B4%D9%81%D8%AA+%D9%85%D9%84%D9%81%D9%83+%D8%B9%D9%84%D9%89+%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9+%D9%88%D8%AD%D8%A8%D9%8A%D8%AA+%D8%A3%D8%AA%D9%88%D8%A7%D8%B5%D9%84+%D9%85%D8%B9%D8%A7%D9%83.",
+  en: "https://wa.me/201228989799?text=Hi+Mohamed%2C+I+found+your+portfolio+and+would+like+to+talk.",
+};
+
 export default function Home() {
   const [lang, setLang] = useState<"ar" | "en">("ar");
 
@@ -129,7 +134,7 @@ export default function Home() {
                   {lang === 'ar' ? 'تواصل' : 'Contact'}
                 </h4>
                 <div className="flex flex-col gap-2">
-                  <a href="tel:+201228989799" className="text-white text-xs font-bold hover:text-[#06b6d4] transition-all">+201228989799</a>
+                  <a href={WA_LINK[lang]} target="_blank" rel="noopener noreferrer" className="text-white text-xs font-bold hover:text-[#06b6d4] transition-all">+201228989799</a>
                   <a href="mailto:moibrahem522@gmail.com" className="text-white text-xs font-bold hover:text-[#06b6d4] transition-all">moibrahem522@gmail.com</a>
                 </div>
               </div>
