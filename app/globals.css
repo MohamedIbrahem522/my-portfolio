@@ -119,11 +119,17 @@ html[data-theme="light"] [class*="shadow-["]:not([class*="drop-shadow"]) { box-s
 html[data-theme="light"] [class*="drop-shadow-["] { filter: none; }
 
 /* --- gradients --- */
-/* the hero photo dissolves into the white card: fully opaque white at the
-   edge, and opacity 1 so no dark pixel shows through as gray */
+/* hero: no fade at all on white. Any white gradient over a dark photo turns
+   gray, so the photo keeps its clean clipped edge inside the frame. */
 html[data-theme="light"] [class*="from-[#070708]"] {
-  opacity: 1;
-  background-image: linear-gradient(to top, #ffffff 0%, #ffffff 9%, rgba(255, 255, 255, 0) 40%);
+  background-image: none;
+}
+/* about: the dark theme feathers the photo's edges into the card. On white that
+   feather reads as a white halo, so the light theme gives it a clean edge. */
+html[data-theme="light"] img[src*="about-portrait"] {
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+  border-radius: 1rem;
 }
 html[data-theme="light"] [class*="from-[#050505]"] {
   background-image: linear-gradient(to right, var(--lt-band), transparent, var(--lt-band));
