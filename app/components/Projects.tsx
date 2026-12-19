@@ -68,13 +68,13 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/shop-from-dubai-03-product.webp", caption: "تفاصيل المنتج: السعر والمعرض والشراء عبر واتساب" },
           { src: "/imges/shop-from-dubai-04-contact.webp", caption: "الطلب والتواصل: الشراء عبر واتساب ونموذج المراسلة" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/PC-Store", live: "https://pc-store-six-peach.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "متجر الحاسوب PC-Store", category: "واجهة متجر (ديمو)", tech: ["React 18", "React Router", "MUI", "عربي / إنجليزي (RTL)"], icon: <Code2 size={22} />, desc: "واجهة متجر أجهزة كمبيوتر ثنائية اللغة (عربي RTL وإنجليزي) مبنية بـ React: 83 منتجاً، تصفح بالأقسام وصفحات منتجات. للعرض فقط، لا توجد طلبات أو مدفوعات حقيقية." , shots: [
+        { repo: "https://github.com/MohamedIbrahem522/PC-Store", live: "https://pc-store-six-peach.vercel.app/", liveLabel: "الموقع الحي", title: "متجر الحاسوب PC-Store", category: "واجهة متجر (ديمو)", tech: ["React 18", "React Router", "MUI", "عربي / إنجليزي (RTL)"], icon: <Code2 size={22} />, desc: "واجهة متجر أجهزة كمبيوتر ثنائية اللغة (عربي RTL وإنجليزي) مبنية بـ React: 83 منتجاً، تصفح بالأقسام وصفحات منتجات. للعرض فقط، لا توجد طلبات أو مدفوعات حقيقية." , shots: [
           { src: "/imges/cover-pc.webp", caption: "الصفحة الرئيسية بواجهة عربية (RTL): شريط الأقسام وعروض النهارده وتصفح الأقسام" },
           { src: "/imges/pc-store-02-catalogue-ar.webp", caption: "الكتالوج: كل الـ83 قطعة مع بحث وفلترة بالقسم والماركة" },
           { src: "/imges/pc-store-03-product-mobile-ar.webp", caption: "صفحة المنتج على الموبايل: السعر والمخزون وأضف للسلة" },
           { src: "/imges/pc-store-04-home-en.webp", caption: "نفس الصفحة الرئيسية بعد التبديل للإنجليزية (LTR)" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/GradProjectYOLOv8-ArEn", live: "https://gradprojectyolov8-aren.pages.dev/live", liveLabel: "نسخة تجريبية مباشرة", title: "مشروع التخرج (YOLOv8)", category: "ديمو رؤية حاسوبية", tech: ["Python", "FastAPI", "YOLOv8", "PyTorch"], icon: <GraduationCap size={22} />, desc: "صفحة مباشرة لمشروع تخرجي: ارفع صورة أو شغّل الكاميرا، وYOLOv8 يرسم مربعًا حول كل جسم يجده ويكتب اسمه عربي أو إنجليزي. الموديل هو موديل مشروع التخرج، مش موديل إنتاج مدرَّب، وأول زيارة بتنزّله (حوالي 13 ميجابايت) وبعدها المتصفح بيحتفظ بيه والكشف بيتم عليه." , shots: [
+        { repo: "https://github.com/MohamedIbrahem522/GradProjectYOLOv8-ArEn", live: "https://gradprojectyolov8-aren.pages.dev/live", liveLabel: "الموقع الحي", title: "مشروع التخرج (YOLOv8)", category: "ديمو رؤية حاسوبية", tech: ["Python", "FastAPI", "YOLOv8", "PyTorch"], icon: <GraduationCap size={22} />, desc: "صفحة مباشرة لمشروع تخرجي: ارفع صورة أو شغّل الكاميرا، وYOLOv8 يرسم مربعًا حول كل جسم يجده ويكتب اسمه عربي أو إنجليزي. الموديل هو موديل مشروع التخرج، مش موديل إنتاج مدرَّب، وأول زيارة بتنزّله (حوالي 13 ميجابايت) وبعدها المتصفح بيحتفظ بيه والكشف بيتم عليه." , shots: [
           { src: "/imges/yolo-03-live.webp", caption: "صفحة الديمو: YOLOv8 بيرسم المربعات على الصورة التجريبية، الأتوبيس وثلاثة أشخاص" },
           { src: "/imges/yolo-02-output.webp", caption: "الصورة اللي الـ API بيرجعها لنفس الصورة: مربعات YOLOv8 مرسومة على الأصل" }
         ], },
@@ -82,13 +82,13 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/cover-bazaar.webp", caption: "صفحة استكشاف الـ API: بيعمل إيه وحالته والبيانات التجريبية" },
           { src: "/imges/bazaar-02-health.webp", caption: "استجابة /health من تشغيل تجريبي: مخزن في الذاكرة، بخمسة أقسام واثني عشر منتجًا" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/mo-movie", live: "https://mo-movie.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "منصة MO Movie", category: "واجهة بث عربية", tech: ["Next.js", "Tailwind CSS", "TMDB API"], icon: <Film size={22} />, desc: "متصفح أفلام عربي بالكامل من اليمين لليسار مبني على TMDB: بانر لفيلم مميز، وقوائم الأكثر رواجًا، وصفحة فيلم فيها طاقم التمثيل والمدة والميزانية، وبحث بالعربية أو الإنجليزية، وقائمة مشاهدة محفوظة في المتصفح. للاستعراض فقط، بدون تشغيل." , shots: [
+        { repo: "https://github.com/MohamedIbrahem522/mo-movie", live: "https://mo-movie.vercel.app/", liveLabel: "الموقع الحي", title: "منصة MO Movie", category: "واجهة بث عربية", tech: ["Next.js", "Tailwind CSS", "TMDB API"], icon: <Film size={22} />, desc: "متصفح أفلام عربي بالكامل من اليمين لليسار مبني على TMDB: بانر لفيلم مميز، وقوائم الأكثر رواجًا، وصفحة فيلم فيها طاقم التمثيل والمدة والميزانية، وبحث بالعربية أو الإنجليزية، وقائمة مشاهدة محفوظة في المتصفح. للاستعراض فقط، بدون تشغيل." , shots: [
           { src: "/imges/cover-movie.webp", caption: "الرئيسية: بانر الفيلم المميز وقائمة الأكثر رواجًا" },
           { src: "/imges/movie-ar-02-film.webp", caption: "صفحة الفيلم: القصة وطاقم التمثيل وبطاقة التفاصيل" },
           { src: "/imges/movie-ar-03-search.webp", caption: "نتائج البحث عن «حرب»: 20 فيلمًا في الصفحة الأولى" },
           { src: "/imges/movie-ar-04-mobile.webp", caption: "الرئيسية على الموبايل بعرض 390 بكسل" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/Book-Store", live: "https://book-store-7gck.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "متجر الكتب Book Store", category: "مكتبة عربية", tech: ["HTML", "CSS", "JavaScript"], icon: <Rocket size={22} />, desc: "مكتبة عربية: كتاب مميز بخصم، وفهرس فيه 26 كتابًا مع فلاتر للأقسام والسعر، وصفحة كتاب فيها المخزون والشراء، وسلة محفوظة في المتصفح، ووضع نهاري وليلي. واجهة ثابتة بدون خادم." , shots: [
+        { repo: "https://github.com/MohamedIbrahem522/Book-Store", live: "https://book-store-7gck.vercel.app/", liveLabel: "الموقع الحي", title: "متجر الكتب Book Store", category: "مكتبة عربية", tech: ["HTML", "CSS", "JavaScript"], icon: <Rocket size={22} />, desc: "مكتبة عربية: كتاب مميز بخصم، وفهرس فيه 26 كتابًا مع فلاتر للأقسام والسعر، وصفحة كتاب فيها المخزون والشراء، وسلة محفوظة في المتصفح، ووضع نهاري وليلي. واجهة ثابتة بدون خادم." , shots: [
           { src: "/imges/book-ar-05-home.webp", caption: "الرئيسية بالعربي (RTL): الكتاب المميز والبحث وشريط الأقسام" },
           { src: "/imges/book-ar-01-home.webp", caption: "الرئيسية في الوضع الفاتح" },
           { src: "/imges/book-ar-02-catalogue.webp", caption: "كل الكتب: 26 كتابًا مع فلاتر الأقسام" },
@@ -157,12 +157,12 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
                       src={shots[0].src}
                       alt={project.title}
                       loading="lazy"
-                      className="block h-auto w-auto max-w-full max-h-[210px] md:max-h-[300px] rounded-2xl border border-cyan-500/20 bg-black/40 shadow-[0_0_20px_rgba(6,182,212,0.12)]"
+                      className="block h-auto w-auto max-w-full max-h-[165px] md:max-h-[235px] rounded-2xl border border-cyan-500/20 bg-black/40 shadow-[0_0_20px_rgba(6,182,212,0.12)]"
                     />
                   </div>
                   )}
-                  <div className={shots ? "flex flex-col" : "contents"}>
-                    <div className="relative mb-4">
+                  <div className={shots ? "flex flex-col gap-3" : "contents"}>
+                    <div className="relative mb-0">
                       <div className="absolute inset-0 bg-cyan-500/20 blur-xl rounded-full opacity-50"></div>
                       <div className="relative w-11 h-11 bg-black border border-cyan-500/40 rounded-2xl flex items-center justify-center text-cyan-400 md:group-hover:text-black md:group-hover:bg-cyan-500 transition-all duration-500 shadow-[0_0_20px_rgba(6,182,212,0.2)]">
                         {project.icon}
@@ -170,7 +170,7 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
                     </div>
 
                     <div className="flex-grow text-start">
-                      <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 mb-3">
+                      <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 mb-0">
                         <h3 className="text-lg md:text-xl text-white font-bold md:group-hover:text-cyan-400 transition-colors leading-tight">{project.title}</h3>
                         <div className="flex w-full flex-wrap items-center justify-end gap-x-3 gap-y-1 md:w-auto">
                           {"live" in project && project.live && (
@@ -188,17 +188,17 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
                       <p className="text-gray-400 text-xs md:text-sm leading-relaxed mb-0 font-medium opacity-80 md:group-hover:opacity-100">{project.desc}</p>
                     </div>
 
-                    <div className="flex flex-wrap gap-2 mt-4">
+                    <div className="flex flex-wrap gap-2 mt-0">
                       {project.tech.map((tag, i) => (
                         <span key={i} className="px-3 py-1 bg-cyan-500/5 border border-cyan-500/20 rounded-lg text-[10px] text-cyan-200/70 font-bold md:group-hover:border-cyan-500/50 md:group-hover:text-cyan-100 transition-all">{tag}</span>
                       ))}
                     </div>
 
-                    <div className="flex items-center justify-between gap-3 pt-3 mt-4 border-t border-white/5">
+                    <div className="flex items-center justify-between gap-3 pt-3 mt-1 border-t border-white/5">
                       {"repo" in project && project.repo ? (
                         <>
                           <a href={project.repo} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-cyan-400 hover:text-cyan-200 transition-colors tracking-widest uppercase">
-                            {isAr ? "المستودع" : "Repository"} ↗
+                            {isAr ? "الريبو" : "Repository"} ↗
                           </a>
                           <a href={project.repo} target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="w-9 h-9 shrink-0 flex items-center justify-center rounded-xl border border-cyan-500/25 bg-black/40 text-cyan-300/80 hover:text-cyan-200 hover:border-cyan-500/60 transition-all">
                             <Github size={16} />
