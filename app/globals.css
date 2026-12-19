@@ -1,30 +1,32 @@
 @import "tailwindcss";
 
 @theme {
-  --color-paper: #fafaf7;
-  --color-ink: #121316;
-  --color-muted: #5a5d63;
-  --color-line: #e4e2db;
-  --color-accent: #1d4ed8;
-  --color-accent-ink: #1e3a8a;
-  --font-cairo: "Cairo", system-ui, sans-serif;
+  /* تعريف الألوان - دي اللي بتخلي hover:text-primary يشتغل */
+  --color-primary: #00eeff; 
+  --color-main-bg: #00080f;
+
+  /* تعريف الفونت */
+  --font-cairo: "Cairo", sans-serif;
+
+  /* الأنميشنز */
+  @keyframes scroll-dot {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(18px); opacity: 0; }
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  --animation-scroll-dot: scroll-dot 1.8s ease-in-out infinite;
+  --animation-float-slow: float 3s ease-in-out infinite;
 }
 
 @layer base {
-  html { scroll-padding-top: 7rem; scroll-behavior: smooth; }
   body {
-    background-color: var(--color-paper);
-    color: var(--color-ink);
+    background-color: var(--color-main-bg);
+    color: white;
     font-family: var(--font-cairo);
-    line-height: 1.65;
-  }
-  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; border-radius: 4px; }
-  ::selection { background: #dbe5ff; }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    * { transition: none !important; animation: none !important; }
   }
 }
-
-section[id] { scroll-margin-top: 6rem; }
-input, textarea { scroll-margin-top: 9rem; scroll-margin-bottom: 3rem; }
