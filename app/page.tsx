@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import About from "./components/About";
 import SkillsBar from "./components/SkillsBar";
 import Skills from "./components/Skills"; 
 import Experience from "./components/Experience"; 
@@ -62,6 +63,10 @@ export default function Home() {
         <Hero lang={lang} t={t} userData={userData} />
       </section>
       
+      <section id="About">
+        <About lang={lang} />
+      </section>
+
       <section id="Skills">
         <Skills lang={lang} />
       </section>
