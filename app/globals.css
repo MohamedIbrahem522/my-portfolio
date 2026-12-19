@@ -31,17 +31,31 @@
   }
 }
 /* ---------------------------------------------------------------
-   Light theme. The page is designed dark-first with literal colors,
-   so the white pass is an override layer keyed off data-theme.
-   Cyan is pushed to cyan-700 so it still reads on white.
+   Light theme.
+   One palette for the whole page: navy ink, a single cyan accent,
+   white surfaces on a very light gray page. The dark design is
+   written with literal colors, so this is an override layer keyed
+   off data-theme.
    --------------------------------------------------------------- */
 html[data-theme="light"] {
   color-scheme: light;
+
+  --lt-bg: #f8fafc;
+  --lt-band: #eef2f7;
+  --lt-surface: #ffffff;
+  --lt-ink: #0f172a;
+  --lt-ink-2: #1e293b;
+  --lt-ink-3: #334155;
+  --lt-line: #cbd5e1;
+  --lt-accent: #0e7490;
+  --lt-accent-line: #0891b2;
+  --lt-accent-wash: rgba(8, 145, 178, 0.10);
+  --lt-shadow: 0 1px 2px rgba(15, 23, 42, 0.05), 0 10px 24px rgba(15, 23, 42, 0.07);
 }
 
 html[data-theme="light"] body {
-  background-color: #f8fafc;
-  color: #0f172a;
+  background-color: var(--lt-bg);
+  color: var(--lt-ink-2);
 }
 
 /* the moving dot field is a dark-only effect */
@@ -50,53 +64,58 @@ html[data-theme="light"] #glowParticles {
 }
 
 /* --- surfaces --- */
-html[data-theme="light"] [class*="bg-[#0a0a0b]"] { background-color: #ffffff; }
-html[data-theme="light"] [class*="bg-[#080808]"] { background-color: #ffffff; }
-html[data-theme="light"] [class*="bg-[#070708]"] { background-color: #ffffff; }
-html[data-theme="light"] [class*="bg-[#050505]"] { background-color: #f1f5f9; }
-html[data-theme="light"] [class*="bg-black/60"] { background-color: rgba(255, 255, 255, 0.92); }
-html[data-theme="light"] [class*="bg-black/40"] { background-color: #f1f5f9; }
-html[data-theme="light"] .bg-black { background-color: #f1f5f9; }
-html[data-theme="light"] [class*="bg-white/"] { background-color: rgba(15, 23, 42, 0.04); }
-html[data-theme="light"] [class*="bg-white/20"] { background-color: #cbd5e1; }
+html[data-theme="light"] [class*="bg-[#0a0a0b]"],
+html[data-theme="light"] [class*="bg-[#080808]"],
+html[data-theme="light"] [class*="bg-[#070708]"] { background-color: var(--lt-surface); }
+html[data-theme="light"] [class*="bg-[#050505]"] { background-color: var(--lt-band); }
+html[data-theme="light"] [class*="bg-black/60"] { background-color: rgba(255, 255, 255, 0.94); }
+html[data-theme="light"] [class*="bg-black/40"],
+html[data-theme="light"] .bg-black { background-color: var(--lt-band); }
+html[data-theme="light"] [class*="bg-white/"] { background-color: var(--lt-band); }
+html[data-theme="light"] [class*="bg-white/20"] { background-color: var(--lt-line); }
 
-html[data-theme="light"] [class*="bg-[#06b6d4]"] { background-color: #0891b2; }
-html[data-theme="light"] [class*="bg-[#06b6d4]/5"] { background-color: rgba(8, 145, 178, 0.06); }
-html[data-theme="light"] [class*="bg-[#06b6d4]/1"] { background-color: rgba(8, 145, 178, 0.10); }
-html[data-theme="light"] [class*="bg-[#06b6d4]/2"] { background-color: rgba(8, 145, 178, 0.14); }
+/* --- accent --- */
+html[data-theme="light"] [class*="bg-[#06b6d4]"] { background-color: var(--lt-accent); }
+html[data-theme="light"] [class*="bg-[#06b6d4]/5"],
+html[data-theme="light"] [class*="bg-[#06b6d4]/1"] { background-color: var(--lt-accent-wash); }
+html[data-theme="light"] [class*="bg-[#06b6d4]/2"] { background-color: rgba(8, 145, 178, 0.16); }
+/* solid accent buttons keep white labels */
+html[data-theme="light"] [class*="bg-[#06b6d4]"]:not([class*="bg-[#06b6d4]/"]) { color: #ffffff; }
 
-/* neon halos and soft glows carry no meaning on white */
-html[data-theme="light"] [class*="bg-cyan-500/"] { background-color: transparent; }
+html[data-theme="light"] [class*="bg-cyan-500/10"],
+html[data-theme="light"] [class*="bg-cyan-500/20"] { background-color: transparent; }
+html[data-theme="light"] [class*="bg-cyan-500/5"] { background-color: var(--lt-accent-wash); }
 html[data-theme="light"] .bg-cyan-500,
-html[data-theme="light"] .bg-cyan-400 { background-color: #0891b2; }
+html[data-theme="light"] .bg-cyan-400 { background-color: var(--lt-accent-line); }
 html[data-theme="light"] [class*="bg-[radial-gradient"] { background-image: none; }
+
+/* neon halos carry no meaning on white */
 html[data-theme="light"] [class~="blur-[90px]"],
 html[data-theme="light"] [class~="blur-md"],
 html[data-theme="light"] [class~="blur-xl"],
 html[data-theme="light"] [class~="blur-2xl"] { display: none; }
 
 /* --- text --- */
-html[data-theme="light"] [class*="text-white"] { color: #0f172a; }
+html[data-theme="light"] [class*="text-white"] { color: var(--lt-ink); }
 html[data-theme="light"] [class*="text-white/60"],
 html[data-theme="light"] [class*="text-white/35"],
-html[data-theme="light"] [class*="text-white/25"] { color: #64748b; }
+html[data-theme="light"] [class*="text-white/25"] { color: var(--lt-ink-3); }
 html[data-theme="light"] [class*="text-gray-200"],
-html[data-theme="light"] [class*="text-gray-300"] { color: #334155; }
-html[data-theme="light"] [class*="text-gray-400"] { color: #475569; }
-html[data-theme="light"] [class*="text-gray-500"] { color: #64748b; }
-html[data-theme="light"] [class*="text-cyan-200"] { color: #475569; }
-html[data-theme="light"] [class*="text-cyan-"] { color: #0e7490; }
+html[data-theme="light"] [class*="text-gray-300"],
+html[data-theme="light"] [class*="text-gray-400"] { color: var(--lt-ink-2); }
+html[data-theme="light"] [class*="text-gray-500"] { color: var(--lt-ink-3); }
+html[data-theme="light"] [class*="text-cyan-"] { color: var(--lt-accent); }
 html[data-theme="light"] [class*="text-[#06b6d4]"],
-html[data-theme="light"] [class*="text-[#06B6D4]"] { color: #0e7490; }
+html[data-theme="light"] [class*="text-[#06B6D4]"] { color: var(--lt-accent); }
 
 /* --- borders --- */
-html[data-theme="light"] [class*="border-white/"] { border-color: #e2e8f0; }
-html[data-theme="light"] [class*="border-[#06b6d4]"] { border-color: rgba(14, 116, 144, 0.32); }
-html[data-theme="light"] [class*="border-cyan-500/"] { border-color: rgba(14, 116, 144, 0.30); }
-html[data-theme="light"] .border-cyan-500 { border-color: #0891b2; }
+html[data-theme="light"] [class*="border-white/"] { border-color: var(--lt-line); }
+html[data-theme="light"] [class*="border-[#06b6d4]"] { border-color: var(--lt-accent-line); }
+html[data-theme="light"] [class*="border-cyan-500/"] { border-color: var(--lt-accent-line); }
+html[data-theme="light"] .border-cyan-500 { border-color: var(--lt-accent-line); }
 
 /* --- shadows: soft depth instead of neon --- */
-html[data-theme="light"] [class*="shadow-["]:not([class*="drop-shadow"]) { box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06); }
+html[data-theme="light"] [class*="shadow-["]:not([class*="drop-shadow"]) { box-shadow: var(--lt-shadow); }
 html[data-theme="light"] [class*="drop-shadow-["] { filter: none; }
 
 /* --- gradients --- */
@@ -104,8 +123,8 @@ html[data-theme="light"] [class*="from-[#070708]"] {
   background-image: linear-gradient(to top, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0) 34%);
 }
 html[data-theme="light"] [class*="from-[#050505]"] {
-  background-image: linear-gradient(to right, #f1f5f9, transparent, #f1f5f9);
+  background-image: linear-gradient(to right, var(--lt-band), transparent, var(--lt-band));
 }
 
-/* timeline dot sits on white cards in light mode */
+/* the timeline dot sits on white cards in light mode */
 html[data-theme="light"] .exp-item [class*="bg-[#050505]"] { background-color: #ffffff; }
