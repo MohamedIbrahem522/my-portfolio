@@ -122,3 +122,4 @@ const Skills = ({ lang }: SkillsProps) => {
 };
 
 export default Skills;
+// Skills groups: Frontend, Backend, AI & Tools.
