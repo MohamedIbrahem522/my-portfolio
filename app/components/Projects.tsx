@@ -175,9 +175,6 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
                               {project.liveLabel ? project.liveLabel : (isAr ? "الموقع الحي" : "Live")}
                             </a>
                           )}
-                          <a href={project.repo} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-cyan-400 hover:text-cyan-200 transition-colors tracking-widest uppercase">
-                            GitHub
-                          </a>
                           {"extra" in project && project.extra && (
                             <a href={project.extra.href} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-cyan-400/80 hover:text-cyan-300 tracking-widest uppercase">
                               {project.extra.label} ↗
@@ -192,6 +189,21 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
                       {project.tech.map((tag, i) => (
                         <span key={i} className="px-3 py-1 bg-cyan-500/5 border border-cyan-500/20 rounded-lg text-[10px] text-cyan-200/70 font-bold md:group-hover:border-cyan-500/50 md:group-hover:text-cyan-100 transition-all">{tag}</span>
                       ))}
+                    </div>
+
+                    <div className="flex items-center justify-between gap-3 pt-4 mt-6 border-t border-white/5">
+                      {"repo" in project && project.repo ? (
+                        <>
+                          <a href={project.repo} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-cyan-400 hover:text-cyan-200 transition-colors tracking-widest uppercase">
+                            {isAr ? "المستودع" : "Repository"} ↗
+                          </a>
+                          <a href={project.repo} target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="w-9 h-9 shrink-0 flex items-center justify-center rounded-xl border border-cyan-500/25 bg-black/40 text-cyan-300/80 hover:text-cyan-200 hover:border-cyan-500/60 transition-all">
+                            <Github size={16} />
+                          </a>
+                        </>
+                      ) : (
+                        <span className="text-[10px] font-black text-white/25 tracking-widest uppercase">{isAr ? "مشروع خاص" : "Private project"}</span>
+                      )}
                     </div>
                   </div>
 
