@@ -53,6 +53,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html 
       lang="en" 
       dir="ltr" 
+      data-theme="dark"
       className={cairo.variable} 
       suppressHydrationWarning
     >
@@ -60,6 +61,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         className={`${cairo.className} font-cairo antialiased bg-[#020202] text-white min-h-screen relative`}
         suppressHydrationWarning
       >
+        {/* يقرأ اختيار الزائر قبل أول رسم عشان مفيش وميض */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{if(localStorage.getItem('theme')==='light'){document.documentElement.setAttribute('data-theme','light');}}catch(e){}})();`,
+          }}
+        />
+
         <main className="relative z-10 w-full">
           {children}
         </main>
