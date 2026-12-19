@@ -1,5 +1,11 @@
 "use client";
 import React, { useEffect, useRef, useState } from "react";
+import { Tajawal } from "next/font/google";
+
+// Cairo draws an isolated waw as a loop with a descender, which reads like a Latin "g"
+// when the letter stands alone between two Latin words. This companion Arabic font
+// is used only for that one character.
+const wawFont = Tajawal({ subsets: ["arabic"], weight: ["400"], display: "swap" });
 
 const About = ({ lang }: { lang: "ar" | "en" }) => {
   const isAr = lang === "ar";
@@ -66,6 +72,20 @@ const About = ({ lang }: { lang: "ar" | "en" }) => {
   };
 
   const t = content[lang];
+
+  // The lone conjunction between the two Latin words is drawn with the companion
+  // font so it reads as a waw instead of a "g". Every other waw on the page is
+  // part of an Arabic word and keeps Cairo.
+  const renderPara = (txt: string) => {
+    const marker = "React و Node.js";
+    if (!isAr || !txt.includes(marker)) return txt;
+    const [before, after] = txt.split(marker);
+    return (
+      <>
+        {before}React <span className={wawFont.className}>و</span> Node.js{after}
+      </>
+    );
+  };
   const shown = !armed || isVisible;
   const step = (i: number) =>
     `transition-all duration-700 ease-out ${shown ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`;
@@ -98,7 +118,7 @@ const About = ({ lang }: { lang: "ar" | "en" }) => {
           <div className="space-y-4">
             {t.body.map((para, i) => (
               <p key={i} className="text-gray-400 text-sm leading-relaxed">
-                {para}
+                {renderPara(para)}
               </p>
             ))}
           </div>
