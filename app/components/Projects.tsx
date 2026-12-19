@@ -172,18 +172,6 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
                     <div className="flex-grow text-start">
                       <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 mb-0">
                         <h3 className="text-lg md:text-xl text-white font-bold md:group-hover:text-cyan-400 transition-colors leading-tight">{project.title}</h3>
-                        <div className="flex w-full flex-wrap items-center justify-end gap-x-3 gap-y-1 md:w-auto">
-                          {"live" in project && project.live && (
-                            <a href={project.live} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-cyan-400 hover:text-cyan-200 transition-colors tracking-widest uppercase">
-                              {project.liveLabel ? project.liveLabel : (isAr ? "الموقع الحي" : "Live")}
-                            </a>
-                          )}
-                          {"extra" in project && project.extra && (
-                            <a href={project.extra.href} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-cyan-400/80 hover:text-cyan-300 tracking-widest uppercase">
-                              {project.extra.label} ↗
-                            </a>
-                          )}
-                        </div>
                       </div>
                       <p className="text-gray-400 text-xs md:text-sm leading-relaxed mb-0 font-medium opacity-80 md:group-hover:opacity-100">{project.desc}</p>
                     </div>
@@ -195,17 +183,21 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
                     </div>
 
                     <div className="flex items-center justify-between gap-3 pt-3 mt-1 border-t border-white/5">
-                      {"repo" in project && project.repo ? (
-                        <>
-                          <a href={project.repo} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-cyan-400 hover:text-cyan-200 transition-colors tracking-widest uppercase">
-                            {isAr ? "الريبو" : "Repository"} ↗
-                          </a>
-                          <a href={project.repo} target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="w-9 h-9 shrink-0 flex items-center justify-center rounded-xl border border-cyan-500/25 bg-black/40 text-cyan-300/80 hover:text-cyan-200 hover:border-cyan-500/60 transition-all">
-                            <Github size={16} />
-                          </a>
-                        </>
+                      {"live" in project && project.live ? (
+                        <a href={project.live} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-cyan-400 hover:text-cyan-200 transition-colors tracking-widest uppercase">
+                          {isAr ? "الديمو" : "Demo"} ↗
+                        </a>
+                      ) : "repo" in project && project.repo ? (
+                        <a href={project.repo} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-cyan-400 hover:text-cyan-200 transition-colors tracking-widest uppercase">
+                          {isAr ? "الريبو" : "Repository"} ↗
+                        </a>
                       ) : (
                         <span className="text-[10px] font-black text-white/25 tracking-widest uppercase">{isAr ? "مشروع خاص" : "Private project"}</span>
+                      )}
+                      {"repo" in project && project.repo && (
+                        <a href={project.repo} target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="w-9 h-9 shrink-0 flex items-center justify-center rounded-xl border border-cyan-500/25 bg-black/40 text-cyan-300/80 hover:text-cyan-200 hover:border-cyan-500/60 transition-all">
+                          <Github size={16} />
+                        </a>
                       )}
                     </div>
                   </div>
