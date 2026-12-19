@@ -119,8 +119,11 @@ html[data-theme="light"] [class*="shadow-["]:not([class*="drop-shadow"]) { box-s
 html[data-theme="light"] [class*="drop-shadow-["] { filter: none; }
 
 /* --- gradients --- */
+/* the hero photo dissolves into the white card: fully opaque white at the
+   edge, and opacity 1 so no dark pixel shows through as gray */
 html[data-theme="light"] [class*="from-[#070708]"] {
-  background-image: linear-gradient(to top, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0) 34%);
+  opacity: 1;
+  background-image: linear-gradient(to top, #ffffff 0%, #ffffff 9%, rgba(255, 255, 255, 0) 40%);
 }
 html[data-theme="light"] [class*="from-[#050505]"] {
   background-image: linear-gradient(to right, var(--lt-band), transparent, var(--lt-band));
