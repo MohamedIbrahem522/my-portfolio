@@ -111,11 +111,11 @@ const About = ({ lang }: { lang: "ar" | "en" }) => {
                 <img
                   src="/imges/about-portrait.webp"
                   alt={t.photoAlt}
-                  width={900}
-                  height={1007}
+                  width={943}
+                  height={1056}
                   loading="lazy"
                   decoding="async"
-                  className="block w-full h-auto [mask-image:linear-gradient(to_bottom,#000_92%,transparent_100%),linear-gradient(to_top,#000_96%,transparent_100%),linear-gradient(to_right,#000_94%,transparent_100%),linear-gradient(to_left,#000_94%,transparent_100%)] [mask-composite:intersect] md:[mask-image:linear-gradient(to_bottom,#000_84%,transparent_100%),linear-gradient(to_top,#000_93%,transparent_100%),linear-gradient(to_right,#000_90%,transparent_100%),linear-gradient(to_left,#000_90%,transparent_100%)]"
+                  className="block w-full h-auto [mask-image:linear-gradient(to_bottom,#000_82%,transparent_100%),linear-gradient(to_top,#000_97%,transparent_100%),linear-gradient(to_right,#000_88%,transparent_100%),linear-gradient(to_left,#000_88%,transparent_100%)] [mask-composite:intersect] md:[mask-image:linear-gradient(to_bottom,#000_80%,transparent_100%),linear-gradient(to_top,#000_96%,transparent_100%),linear-gradient(to_right,#000_86%,transparent_100%),linear-gradient(to_left,#000_86%,transparent_100%)]"
                 />
               </div>
             </div>
