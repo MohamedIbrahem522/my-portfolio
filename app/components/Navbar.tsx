@@ -1,6 +1,6 @@
 "use client";
 import React, { useState, useEffect, useRef } from "react";
-import { Menu, X, Globe } from "lucide-react";
+import { Menu, X, Globe, Sun, Moon } from "lucide-react";
 
 interface NavbarProps {
   lang: "ar" | "en";
@@ -17,6 +17,7 @@ const Navbar: React.FC<NavbarProps> = ({ lang, setLang, t }) => {
   const [scrolled, setScrolled] = useState(false);
   const [roleIndex, setRoleIndex] = useState(0);
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
+  const [theme, setTheme] = useState<"dark" | "light">("dark");
   const navRef = useRef<HTMLDivElement>(null);
 
   if (!t || !t.nav) return null;
@@ -25,6 +26,23 @@ const Navbar: React.FC<NavbarProps> = ({ lang, setLang, t }) => {
     if (navRef.current) {
       const rect = navRef.current.getBoundingClientRect();
       setMousePos({ x: e.clientX - rect.left, y: e.clientY - rect.top });
+    }
+  };
+
+  // الثيم بيتقرأ من الـ html بعد ما السكريبت بيحطه قبل الرسم
+  useEffect(() => {
+    const current = document.documentElement.getAttribute("data-theme");
+    if (current === "light") setTheme("light");
+  }, []);
+
+  const toggleTheme = () => {
+    const next = theme === "light" ? "dark" : "light";
+    setTheme(next);
+    document.documentElement.setAttribute("data-theme", next);
+    try {
+      localStorage.setItem("theme", next);
+    } catch (e) {
+      /* التخزين مقفول: الاختيار بيفضل شغال في الصفحة الحالية */
     }
   };
 
@@ -66,7 +84,7 @@ const Navbar: React.FC<NavbarProps> = ({ lang, setLang, t }) => {
           }}
         />
 
-        <div className="relative z-10 px-5 md:px-8 flex justify-between items-center">
+        <div className="relative z-10 px-4 sm:px-5 md:px-8 flex justify-between items-center">
           
           {/* Logo Section - ديزاينك الأصلي */}
           <div className="flex items-center gap-3 group cursor-pointer shrink-0">
@@ -125,6 +143,27 @@ const Navbar: React.FC<NavbarProps> = ({ lang, setLang, t }) => {
 
           {/* Actions - ديزاينك الأصلي */}
           <div className="flex items-center gap-2 md:gap-3">
+            <button
+              onClick={toggleTheme}
+              aria-label={
+                theme === "light"
+                  ? lang === "ar" ? "الوضع الليلي" : "Dark mode"
+                  : lang === "ar" ? "الوضع النهاري" : "Light mode"
+              }
+              title={
+                theme === "light"
+                  ? lang === "ar" ? "الوضع الليلي" : "Dark mode"
+                  : lang === "ar" ? "الوضع النهاري" : "Light mode"
+              }
+              className="group flex items-center justify-center w-[33px] h-[33px] shrink-0 rounded-full bg-[#06b6d4]/10 border border-[#06b6d4]/40 hover:border-[#06b6d4] hover:bg-[#06b6d4]/20 transition-all duration-500 shadow-sm"
+            >
+              {theme === "light" ? (
+                <Moon size={14} className="text-[#06b6d4] group-hover:rotate-[-20deg] transition-transform duration-500" />
+              ) : (
+                <Sun size={14} className="text-[#06b6d4] group-hover:rotate-90 transition-transform duration-700" />
+              )}
+            </button>
+
             <button
               onClick={() => setLang(lang === "ar" ? "en" : "ar")}
               className="group flex items-center gap-2 px-4 md:px-6 py-2 rounded-full bg-[#06b6d4]/10 border border-[#06b6d4]/40 hover:border-[#06b6d4] hover:bg-[#06b6d4]/20 transition-all duration-500 shadow-sm"
