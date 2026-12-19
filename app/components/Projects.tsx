@@ -125,7 +125,7 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
         <div 
           ref={scrollRef}
           onScroll={handleScroll}
-          className="flex md:grid md:grid-cols-2 overflow-x-auto md:overflow-visible no-scrollbar snap-x snap-mandatory gap-6 md:gap-6 pb-10 md:pb-0"
+          className="flex overflow-x-auto no-scrollbar snap-x snap-mandatory gap-6 pb-10"
         >
           {t.projects.map((project, idx) => {
             const shots = "shots" in project ? project.shots : undefined;
@@ -136,7 +136,7 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: idx * 0.1 }}
-              className={`min-w-[85vw] md:min-w-full snap-center group relative h-full ${shots ? "md:col-span-1" : "md:col-span-1"}`}
+              className="min-w-[85vw] md:min-w-[46vw] snap-center group relative h-full"
             >
               <div className="absolute inset-0 bg-cyan-500/10 blur-2xl rounded-[2.5rem] opacity-60 md:group-hover:opacity-100 md:group-hover:bg-cyan-500/20 transition-all duration-700"></div>
               
