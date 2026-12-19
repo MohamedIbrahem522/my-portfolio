@@ -15,6 +15,7 @@ const Contact = ({ lang }: { lang: "ar" | "en" }) => {
   const sectionRef = useRef(null);
   const [formData, setFormData] = useState({ name: "", phone: "", msg: "" });
   const [copied, setCopied] = useState(false);
+  const [showForm, setShowForm] = useState(false);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -157,7 +158,14 @@ const Contact = ({ lang }: { lang: "ar" | "en" }) => {
               </div>
             </div>
 
-            <div className="relative rounded-2xl border border-white/10 bg-white/[0.02] p-5">
+            <button
+              onClick={() => setShowForm((v) => !v)}
+              className="md:hidden flex items-center justify-center gap-2 w-full py-3 rounded-2xl border border-white/10 text-[10px] font-black uppercase tracking-widest text-gray-400 hover:border-[#06b6d4]/40 hover:text-[#06b6d4] transition-all"
+            >
+              {showForm ? (isAr ? "إخفاء النموذج" : "Hide the form") : t.form.or}
+            </button>
+
+            <div className={`relative rounded-2xl border border-white/10 bg-white/[0.02] p-5 ${showForm ? "block" : "hidden"} md:block`}>
               <p className="mb-4 text-center text-[10px] text-gray-500 font-bold uppercase tracking-widest">{t.form.or}</p>
               <form onSubmit={handleWhatsAppSend} className="space-y-3.5 text-start">
                 <div className="flex flex-col gap-1.5">
@@ -182,7 +190,7 @@ const Contact = ({ lang }: { lang: "ar" | "en" }) => {
                 <div className="flex flex-col gap-1.5">
                   <label className="text-[10px] text-gray-500 font-bold uppercase tracking-widest px-1">{t.form.msg}</label>
                   <textarea
-                    rows={3} required
+                    rows={2} required
                     value={formData.msg}
                     className="w-full bg-white/[0.03] border border-white/10 rounded-xl px-4 py-3 text-xs text-white focus:border-[#06b6d4] focus:outline-none focus:bg-[#06b6d4]/5 transition-all resize-none"
                     onChange={(e) => setFormData({ ...formData, msg: e.target.value })}
