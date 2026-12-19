@@ -1,76 +1,226 @@
-import React from "react";
-import type { Lang } from "../page";
-import { projectData } from "../data/projects";
+"use client";
+import React, { useState, useRef } from "react";
+import { motion } from "framer-motion";
+import { Github, GraduationCap, Layers, ShoppingBag, Code2, Film, Rocket, ExternalLink } from "lucide-react";
 
-const blurbs = {
-  en: [
-    "A live Arabic (RTL) store built for a client: REST API, admin dashboard and product image uploads.",
-    "Bilingual computer-parts storefront with 83 products, Arabic RTL and an English switch. Demo only, no real orders.",
-    "Graduation project: object detection in the browser with YOLOv8, from a photo or the camera, labels in Arabic or English.",
-    "REST API for a store: JWT and Google sign-in, orders and reviews. The demo runs on sample data kept in memory.",
-    "Arabic RTL movie browser on the TMDB API: trending, film pages, search and a watchlist. Browsing only, no playback.",
-    "Arabic-first bookshop: 26 books with filters, a cart in the browser, light and dark theme. Static front end.",
-  ],
-  ar: [
-    "متجر عربي شغال لعميل: واجهة خلفية ولوحة تحكم للأدمن ورفع صور للمنتجات.",
-    "واجهة متجر أجهزة كمبيوتر بالعربي والإنجليزي فيها 83 منتج. للعرض فقط، من غير طلبات حقيقية.",
-    "مشروع التخرج: كشف أجسام بـ YOLOv8 جوه المتصفح من صورة أو كاميرا، بأسماء عربي أو إنجليزي.",
-    "واجهة برمجية لمتجر إلكتروني: دخول بـ JWT وجوجل، وطلبات وتقييمات. النسخة التجريبية على بيانات في الذاكرة.",
-    "متصفح أفلام عربي من اليمين لليسار على TMDB: الأكثر رواجًا وصفحة فيلم وبحث وقائمة مشاهدة. استعراض فقط.",
-    "مكتبة بالعربي أولًا: 26 كتابًا بفلاتر، وسلة في المتصفح، ووضع فاتح وليلي. واجهة فقط.",
-  ],
-};
+// Card copy keeps only claims the linked repos support (review 2026-12-17).
+const Projects = ({ lang }: { lang: "ar" | "en" }) => {
+  const isAr = lang === "ar";
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const [activeIndex, setActiveIndex] = useState(0);
 
-const heading = { en: "Projects", ar: "المشاريع" };
-const demoLabel = { en: "Demo", ar: "النسخة التجريبية" };
-const codeLabel = { en: "GitHub", ar: "جيت هاب" };
+  const handleScroll = () => {
+    if (scrollRef.current && window.innerWidth < 768) {
+      const { scrollLeft, offsetWidth } = scrollRef.current;
+      const index = Math.round(Math.abs(scrollLeft) / (offsetWidth * 0.85));
+      setActiveIndex(index);
+    }
+  };
 
-const Projects = ({ lang }: { lang: Lang }) => {
-  const list = projectData[lang].projects;
+  const data = {
+    en: {
+      tag: "MY PROJECTS",
+      title: "FEATURED",
+      highlight: "WORKS",
+      projects: [
+        { repo: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Backend", extra: { label: "Frontend repo", href: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Frontend" }, live: "https://shop-from-dubai-frontend.pages.dev/", title: "Shop From Dubai", category: "Freelance Client Project", tech: ["Node.js", "Express.js", "MongoDB", "Cloudinary", "JWT"], icon: <ShoppingBag size={22} />, desc: "Arabic (RTL) e-commerce store built for a client: REST API, JWT admin dashboard, products, categories, reviews and Cloudinary image uploads." , shots: [
+          { src: "/imges/cover-sfd.webp", caption: "Storefront home page, Arabic RTL layout" },
+          { src: "/imges/shop-from-dubai-02-categories.webp", caption: "Category browsing with filters and product grid" },
+          { src: "/imges/shop-from-dubai-03-product.webp", caption: "Product detail with price, gallery and WhatsApp purchase" },
+          { src: "/imges/shop-from-dubai-04-contact.webp", caption: "Order and contact: WhatsApp checkout and message form" }
+        ], },
+        { repo: "https://github.com/MohamedIbrahem522/PC-Store", live: "https://pc-store-six-peach.vercel.app/", liveLabel: "Live demo", title: "PC-Store", category: "Storefront Demo", tech: ["React 18", "React Router", "MUI", "Arabic / English (RTL)"], icon: <Code2 size={22} />, desc: "Bilingual computer-parts storefront built with React: 83 products, full Arabic RTL layout with an EN switch, category browsing and product pages. Demo only. No real orders or payments." , shots: [
+          { src: "/imges/cover-pc.webp", caption: "Home page in Arabic RTL: category bar, today's deals and category browsing" },
+          { src: "/imges/pc-store-02-catalogue-ar.webp", caption: "Catalogue: all 83 parts with search plus category and brand filters" },
+          { src: "/imges/pc-store-03-product-mobile-ar.webp", caption: "Product page on a phone: price, stock and add to cart" },
+          { src: "/imges/pc-store-04-home-en.webp", caption: "Same home page after switching the language to English (LTR)" }
+        ], },
+        { repo: "https://github.com/MohamedIbrahem522/GradProjectYOLOv8-ArEn", live: "https://gradprojectyolov8-aren.pages.dev/live", liveLabel: "Live demo", title: "Graduation Project (YOLOv8)", category: "Computer Vision Demo", tech: ["Python", "FastAPI", "YOLOv8", "PyTorch"], icon: <GraduationCap size={22} />, desc: "A live page for my graduation project: upload a photo or turn on the camera and YOLOv8 draws a box around every object it finds, with labels in Arabic or English. The model is the graduation-project one, not a trained production model, and the first visit downloads it, about 13 MB, then the browser caches it and detection runs there." , shots: [
+          { src: "/imges/yolo-01-live.webp", caption: "The live camera demo: the model runs in the browser and boxes the bus and three people as they move" },
+          { src: "/imges/yolo-02-output.webp", caption: "The annotated image the API returns for that photo: boxes drawn by YOLOv8 on the original" }
+        ], },
+        { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar E-Commerce API", category: "Backend API", tech: ["Node.js", "Express.js", "MongoDB", "JWT", "Cloudinary"], icon: <Layers size={22} />, desc: "Backend only, no shop UI and no live demo: a REST API for a store with JWT and Google sign-in, email/OTP verification, and categories, products, users, reviews and orders, plus image uploads and transactional email. It needs a MongoDB instance to run. The repo also carries a small landing page describing the endpoints." , shots: [
+          { src: "/imges/cover-bazaar.webp", caption: "The API explorer page: what the API does, its status and the sample data" },
+          { src: "/imges/bazaar-02-health.webp", caption: "GET /health on a demo run: an in-memory store, five categories and twelve products" }
+        ], },
+        { repo: "https://github.com/MohamedIbrahem522/mo-movie", live: "https://mo-movie.vercel.app/", liveLabel: "Live demo", title: "MO Movie", category: "Arabic Streaming UI", tech: ["Next.js", "Tailwind CSS", "TMDB API"], icon: <Film size={22} />, desc: "Arabic-first, right-to-left streaming browser built on the TMDB API: a featured hero, weekly trending rows, film pages with cast, runtime and budget, search in Arabic or English, and a watchlist you keep in the browser. Browsing only, with no playback." , shots: [
+          { src: "/imges/cover-movie.webp", caption: "Home: featured film hero and the weekly trending row" },
+          { src: "/imges/movie-ar-02-film.webp", caption: "Film page: synopsis, cast and the details card" },
+          { src: "/imges/movie-ar-03-search.webp", caption: "Search results for \"حرب\", 20 films on the first page" },
+          { src: "/imges/movie-ar-04-mobile.webp", caption: "Home on a phone, 390px wide" }
+        ], },
+        { repo: "https://github.com/MohamedIbrahem522/Book-Store", live: "https://book-store-7gck.vercel.app/", liveLabel: "Live demo", title: "Book Store", category: "Arabic Bookshop", tech: ["HTML", "CSS", "JavaScript"], icon: <Rocket size={22} />, desc: "Arabic-first bookshop: a featured pick with discount pricing, a 26-book catalogue with category and price filters, a book page with stock and add-to-cart, a cart that persists in the browser, and a light and dark theme. Static front end, no backend." , shots: [
+          { src: "/imges/book-ar-04-dark.webp", caption: "Home in the dark theme: the featured book and offers" },
+          { src: "/imges/book-ar-01-home.webp", caption: "Home in the light theme" },
+          { src: "/imges/book-ar-02-catalogue.webp", caption: "Catalogue: all 26 books with category filters" },
+          { src: "/imges/book-ar-03-book.webp", caption: "Book page: price, stock and add to cart" }
+        ], },
+      ]
+    },
+    ar: {
+      tag: "مـشـاريـعـي",
+      title: "أبـرز",
+      highlight: "الأعـمـال",
+      projects: [
+        { repo: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Backend", extra: { label: "ريبو الواجهة", href: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Frontend" }, live: "https://shop-from-dubai-frontend.pages.dev/", title: "Shop From Dubai", category: "مشروع لعميل", tech: ["Node.js", "Express.js", "MongoDB", "Cloudinary", "JWT"], icon: <ShoppingBag size={22} />, desc: "متجر إلكتروني عربي (RTL) تم بناؤه لعميل: واجهة REST API، لوحة تحكم بمصادقة JWT، منتجات وتصنيفات وتقييمات ورفع صور عبر Cloudinary." , shots: [
+          { src: "/imges/cover-sfd.webp", caption: "الصفحة الرئيسية للمتجر بواجهة عربية (RTL)" },
+          { src: "/imges/shop-from-dubai-02-categories.webp", caption: "تصفح التصنيفات مع الفلاتر وشبكة المنتجات" },
+          { src: "/imges/shop-from-dubai-03-product.webp", caption: "تفاصيل المنتج: السعر والمعرض والشراء عبر واتساب" },
+          { src: "/imges/shop-from-dubai-04-contact.webp", caption: "الطلب والتواصل: الشراء عبر واتساب ونموذج المراسلة" }
+        ], },
+        { repo: "https://github.com/MohamedIbrahem522/PC-Store", live: "https://pc-store-six-peach.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "متجر الحاسوب PC-Store", category: "واجهة متجر (ديمو)", tech: ["React 18", "React Router", "MUI", "عربي / إنجليزي (RTL)"], icon: <Code2 size={22} />, desc: "واجهة متجر أجهزة كمبيوتر ثنائية اللغة (عربي RTL وإنجليزي) مبنية بـ React: 83 منتجاً، تصفح بالأقسام وصفحات منتجات. للعرض فقط، لا توجد طلبات أو مدفوعات حقيقية." , shots: [
+          { src: "/imges/cover-pc.webp", caption: "الصفحة الرئيسية بواجهة عربية (RTL): شريط الأقسام وعروض النهارده وتصفح الأقسام" },
+          { src: "/imges/pc-store-02-catalogue-ar.webp", caption: "الكتالوج: كل الـ83 قطعة مع بحث وفلترة بالقسم والماركة" },
+          { src: "/imges/pc-store-03-product-mobile-ar.webp", caption: "صفحة المنتج على الموبايل: السعر والمخزون وأضف للسلة" },
+          { src: "/imges/pc-store-04-home-en.webp", caption: "نفس الصفحة الرئيسية بعد التبديل للإنجليزية (LTR)" }
+        ], },
+        { repo: "https://github.com/MohamedIbrahem522/GradProjectYOLOv8-ArEn", live: "https://gradprojectyolov8-aren.pages.dev/live", liveLabel: "نسخة تجريبية مباشرة", title: "مشروع التخرج (YOLOv8)", category: "ديمو رؤية حاسوبية", tech: ["Python", "FastAPI", "YOLOv8", "PyTorch"], icon: <GraduationCap size={22} />, desc: "صفحة مباشرة لمشروع تخرجي: ارفع صورة أو شغّل الكاميرا، وYOLOv8 يرسم مربعًا حول كل جسم يجده ويكتب اسمه عربي أو إنجليزي. الموديل هو موديل مشروع التخرج، مش موديل إنتاج مدرَّب، وأول زيارة بتنزّله (حوالي 13 ميجابايت) وبعدها المتصفح بيحتفظ بيه والكشف بيتم عليه." , shots: [
+          { src: "/imges/yolo-01-live.webp", caption: "الديمو المباشر بالكاميرا: الموديل شغال جوه المتصفح وبيرسم المربعات على الأتوبيس وثلاثة أشخاص وهم بيتحركوا" },
+          { src: "/imges/yolo-02-output.webp", caption: "الصورة اللي الـ API بيرجعها لنفس الصورة: مربعات YOLOv8 مرسومة على الأصل" }
+        ], },
+        { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar (API لمتجر إلكتروني)", category: "واجهة برمجية خلفية", tech: ["Node.js", "Express.js", "MongoDB", "JWT", "Cloudinary"], icon: <Layers size={22} />, desc: "خلفية فقط، بدون واجهة متجر وبدون نسخة تجريبية: واجهة REST لمتجر فيها JWT وتسجيل بجوجل وتحقق بالبريد ورمز OTP، وأقسام ومنتجات ومستخدمين وتقييمات وطلبات، مع رفع الصور والبريد التلقائي. تحتاج قاعدة MongoDB لتعمل، وفي الريبو صفحة هبوط صغيرة بتوصف نقاط النهاية." , shots: [
+          { src: "/imges/cover-bazaar.webp", caption: "صفحة استكشاف الـ API: بيعمل إيه وحالته والبيانات التجريبية" },
+          { src: "/imges/bazaar-02-health.webp", caption: "استجابة /health من تشغيل تجريبي: مخزن في الذاكرة، بخمسة أقسام واثني عشر منتجًا" }
+        ], },
+        { repo: "https://github.com/MohamedIbrahem522/mo-movie", live: "https://mo-movie.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "منصة MO Movie", category: "واجهة بث عربية", tech: ["Next.js", "Tailwind CSS", "TMDB API"], icon: <Film size={22} />, desc: "متصفح أفلام عربي بالكامل من اليمين لليسار مبني على TMDB: بانر لفيلم مميز، وقوائم الأكثر رواجًا، وصفحة فيلم فيها طاقم التمثيل والمدة والميزانية، وبحث بالعربية أو الإنجليزية، وقائمة مشاهدة محفوظة في المتصفح. للاستعراض فقط، بدون تشغيل." , shots: [
+          { src: "/imges/cover-movie.webp", caption: "الرئيسية: بانر الفيلم المميز وقائمة الأكثر رواجًا" },
+          { src: "/imges/movie-ar-02-film.webp", caption: "صفحة الفيلم: القصة وطاقم التمثيل وبطاقة التفاصيل" },
+          { src: "/imges/movie-ar-03-search.webp", caption: "نتائج البحث عن «حرب»: 20 فيلمًا في الصفحة الأولى" },
+          { src: "/imges/movie-ar-04-mobile.webp", caption: "الرئيسية على الموبايل بعرض 390 بكسل" }
+        ], },
+        { repo: "https://github.com/MohamedIbrahem522/Book-Store", live: "https://book-store-7gck.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "متجر الكتب Book Store", category: "مكتبة عربية", tech: ["HTML", "CSS", "JavaScript"], icon: <Rocket size={22} />, desc: "مكتبة عربية: كتاب مميز بخصم، وفهرس فيه 26 كتابًا مع فلاتر للأقسام والسعر، وصفحة كتاب فيها المخزون والشراء، وسلة محفوظة في المتصفح، ووضع نهاري وليلي. واجهة ثابتة بدون خادم." , shots: [
+          { src: "/imges/book-ar-04-dark.webp", caption: "الرئيسية في الوضع الليلي" },
+          { src: "/imges/book-ar-01-home.webp", caption: "الرئيسية في الوضع الفاتح" },
+          { src: "/imges/book-ar-02-catalogue.webp", caption: "كل الكتب: 26 كتابًا مع فلاتر الأقسام" },
+          { src: "/imges/book-ar-03-book.webp", caption: "صفحة كتاب: السعر والمخزون والشراء" }
+        ], },
+      ]
+    }
+  };
+
+  const t = data[lang];
+
   return (
-    <section id="Projects" className="mx-auto max-w-5xl px-5 py-14 md:py-20 border-t border-line">
-      <h2 className="text-2xl md:text-3xl font-bold mb-10">{heading[lang]}</h2>
-      <ul className="grid gap-x-8 gap-y-12 md:grid-cols-2">
-        {list.map((p, i) => {
-          const shot = ("shots" in p && p.shots ? p.shots[0] : undefined) as { src: string } | undefined;
-          const live = "live" in p ? (p.live as string) : undefined;
-          const extra = "extra" in p ? (p.extra as { label: string; href: string }) : undefined;
-          return (
-            <li key={p.title}>
-              {shot && (
-                <img
-                  src={shot.src}
-                  alt={lang === "ar" ? `لقطة شاشة من مشروع ${p.title}` : `Screenshot of ${p.title}`}
-                  width={1400}
-                  height={775}
-                  loading={i < 2 ? "eager" : "lazy"}
-                  className="w-full aspect-[1400/775] rounded-lg border border-line object-cover bg-white"
-                />
-              )}
-              <h3 className="mt-5 text-xl font-bold">{p.title}</h3>
-              <p className="mt-1.5 text-muted">{blurbs[lang][i]}</p>
-              <p className="mt-2 text-sm text-muted" dir="ltr" style={{ textAlign: lang === "ar" ? "right" : "left" }}>
-                {p.tech.join(" · ")}
-              </p>
-              <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm font-semibold">
-                {live && (
-                  <a href={live} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-4 hover:text-accent-ink">
-                    {demoLabel[lang]}
-                  </a>
-                )}
-                <a href={p.repo} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-4 hover:text-accent-ink">
-                  {codeLabel[lang]}
-                </a>
-                {extra && (
-                  <a href={extra.href} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-4 hover:text-accent-ink">
-                    {extra.label}
-                  </a>
-                )}
-              </p>
-            </li>
-          );
-        })}
-      </ul>
+    /* تم استبدال bg-[#020202] بـ bg-transparent */
+    <section id="Projects" className="py-20 md:py-32 bg-transparent relative overflow-hidden" dir={isAr ? "rtl" : "ltr"}>
+      
+      {/* تم حذف Background Glows (div التوهجات) من هنا لضمان ظهور النقط المتحركة بوضوح */}
+
+      <div className="max-w-7xl mx-auto px-5 md:px-6 relative z-10">
+        {/* Header */}
+        <div className="text-center mb-16 md:mb-24">
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            className="inline-flex items-center gap-2 mb-4 px-4 py-1.5 rounded-full border border-cyan-500/30 bg-cyan-500/10"
+          >
+             <Code2 size={14} className="text-cyan-400" />
+             <span className="text-cyan-400 text-[10px] md:text-xs font-bold uppercase tracking-[0.3em]">{t.tag}</span>
+          </motion.div>
+          <h2 className="text-4xl md:text-6xl text-white font-bold tracking-tighter">
+            {t.title} <span className="text-cyan-500 drop-shadow-[0_0_20px_rgba(6,182,212,0.6)]">{t.highlight}</span>
+          </h2>
+        </div>
+
+        <div 
+          ref={scrollRef}
+          onScroll={handleScroll}
+          className="flex md:grid md:grid-cols-3 overflow-x-auto md:overflow-visible no-scrollbar snap-x snap-mandatory gap-8 md:gap-10 pb-10 md:pb-0"
+        >
+          {t.projects.map((project, idx) => {
+            const shots = "shots" in project ? project.shots : undefined;
+            return (
+            <motion.div 
+              key={idx}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: idx * 0.1 }}
+              className={`min-w-[85vw] md:min-w-full snap-center group relative h-full ${shots ? "md:col-span-3" : ""}`}
+            >
+              <div className="absolute inset-0 bg-cyan-500/10 blur-2xl rounded-[2.5rem] opacity-60 md:group-hover:opacity-100 md:group-hover:bg-cyan-500/20 transition-all duration-700"></div>
+              
+              <div className="relative flex flex-col h-full bg-[#080808]/90 backdrop-blur-2xl border border-cyan-500/30 rounded-[2.5rem] p-8 transition-all duration-500 md:group-hover:border-cyan-500 md:group-hover:shadow-[0_0_40px_rgba(6,182,212,0.3)] md:group-hover:-translate-y-3 overflow-hidden">
+                
+                <div className="mb-6 flex items-center gap-2">
+                  <span className="relative flex h-2 w-2">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+                    <span className="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
+                  </span>
+                  <span className="text-[10px] font-black text-cyan-400/80 tracking-[0.15em] uppercase">{project.category}</span>
+                </div>
+
+                <div className={shots ? "flex flex-col gap-6 lg:gap-8" : "contents"}>
+                  {shots && (
+                  <div className="w-full">
+                    <div className="relative overflow-hidden rounded-2xl border border-cyan-500/20 bg-black/40 shadow-[0_0_20px_rgba(6,182,212,0.12)] aspect-[1400/775]">
+                      <img src={shots[0].src} alt={project.title} loading="lazy" className="block w-full h-full object-cover" />
+                    </div>
+                  </div>
+                  )}
+                  <div className={shots ? "flex flex-col" : "contents"}>
+                    <div className="relative mb-6">
+                      <div className="absolute inset-0 bg-cyan-500/20 blur-xl rounded-full opacity-50"></div>
+                      <div className="relative w-14 h-14 bg-black border border-cyan-500/40 rounded-2xl flex items-center justify-center text-cyan-400 md:group-hover:text-black md:group-hover:bg-cyan-500 transition-all duration-500 shadow-[0_0_20px_rgba(6,182,212,0.2)]">
+                        {project.icon}
+                      </div>
+                    </div>
+
+                    <div className="flex-grow text-start">
+                      <h3 className="text-2xl text-white font-bold mb-4 md:group-hover:text-cyan-400 transition-colors leading-tight">{project.title}</h3>
+                      <p className="text-gray-400 text-sm leading-relaxed mb-8 font-medium opacity-80 md:group-hover:opacity-100">{project.desc}</p>
+                    </div>
+
+                    <div className="flex flex-wrap gap-2 mb-10 mt-auto">
+                      {project.tech.map((tag, i) => (
+                        <span key={i} className="px-3 py-1 bg-cyan-500/5 border border-cyan-500/20 rounded-lg text-[10px] text-cyan-200/70 font-bold md:group-hover:border-cyan-500/50 md:group-hover:text-cyan-100 transition-all">{tag}</span>
+                      ))}
+                    </div>
+
+                    <div className="pt-6 border-t border-white/10">
+                      {"live" in project && project.live && (
+                        <a href={project.live} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between group/live w-full px-2 mb-3">
+                          <span className="text-[11px] font-black text-cyan-400 md:group-hover/live:text-cyan-300 transition-colors tracking-widest uppercase">{project.liveLabel ? project.liveLabel : (isAr ? "زيارة الموقع الحي" : "Live Site")}</span>
+                          <div className="w-10 h-10 rounded-full bg-cyan-500 border border-cyan-400 flex items-center justify-center text-black transition-all duration-500 md:group-hover/live:scale-110">
+                            <ExternalLink size={18} />
+                          </div>
+                        </a>
+                      )}
+                      <a href={project.repo} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between group/btn w-full px-2">
+                        <span className="text-[11px] font-black text-gray-500 md:group-hover/btn:text-cyan-400 transition-colors tracking-widest uppercase">View Project</span>
+                        <div className="w-10 h-10 rounded-full bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 md:group-hover/btn:bg-cyan-500 md:group-hover/btn:text-black transition-all duration-500 md:group-hover/btn:rotate-[360deg]">
+                          <Github size={18} />
+                        </div>
+                      </a>
+                      {"extra" in project && project.extra && (
+                        <a href={project.extra.href} target="_blank" rel="noopener noreferrer" className="block mt-3 px-2 text-[11px] font-black text-cyan-400/80 hover:text-cyan-300 tracking-widest uppercase">{project.extra.label} ↗</a>
+                      )}
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </motion.div>
+            );
+          })}
+        </div>
+
+        <div className="flex md:hidden justify-center gap-2 mt-2">
+          {t.projects.map((_, i) => (
+            <div 
+              key={i}
+              className={`h-1.5 transition-all duration-300 rounded-full ${
+                activeIndex === i ? "w-8 bg-cyan-500 shadow-[0_0_10px_rgba(6,182,212,0.8)]" : "w-2 bg-white/20"
+              }`}
+            />
+          ))}
+        </div>
+      </div>
+
+      <style jsx global>{`
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+      `}</style>
     </section>
   );
 };
