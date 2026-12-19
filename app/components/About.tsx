@@ -105,37 +105,37 @@ const About = ({ lang }: { lang: "ar" | "en" }) => {
         <div
           className={`relative bg-[#0a0a0b] border border-[#06b6d4]/30 rounded-[1.5rem] p-5 sm:p-8 md:max-w-4xl md:mx-auto shadow-[0_0_20px_rgba(6,182,212,0.15)] ${step(2)}`}
         >
-          <div className="md:grid md:grid-cols-[minmax(0,300px)_minmax(0,1fr)] md:gap-9">
+          <div className="md:grid md:grid-cols-[minmax(0,300px)_minmax(0,1fr)] md:items-start md:gap-9">
             <div className="w-full mb-6 md:mb-0">
               <div className="relative">
                 <img
                   src="/imges/about-scene.webp"
                   alt={t.photoAlt}
                   width={900}
-                  height={1200}
+                  height={1350}
                   loading="lazy"
                   decoding="async"
                   className="block w-full h-auto"
                 />
               </div>
             </div>
-            <div className="max-w-[46ch] md:max-w-[44ch] mx-auto md:mx-0 md:h-full md:flex md:flex-col md:justify-between">
+            <div className="max-w-[46ch] md:max-w-[44ch] mx-auto md:mx-0 md:flex md:flex-col">
               <div>
                 <div
                   className={`h-[2px] w-16 mb-5 rounded-full ${isAr ? "bg-gradient-to-l" : "bg-gradient-to-r"} from-[#06b6d4] via-[#06b6d4]/40 to-transparent`}
                 />
-                <p className="text-white text-[15px] sm:text-[16px] font-medium leading-[1.9]">
+                <p className="text-white text-[15px] sm:text-[17px] font-medium leading-[1.95]">
                   {renderPara(t.lead)}
                 </p>
               </div>
-              <div className="space-y-4 mt-5 md:mt-0">
+              <div className="space-y-5 mt-5 md:mt-6">
                 {t.body.map((para, i) => (
-                  <p key={i} className="text-gray-400 text-[13.5px] sm:text-sm leading-[1.95]">
+                  <p key={i} className="text-gray-400 text-[13.5px] sm:text-[14.5px] leading-[2.0]">
                     {renderPara(para)}
                   </p>
                 ))}
               </div>
-              <p className="mt-5 md:mt-0 pt-4 border-t border-[#06b6d4]/25 text-[#06b6d4] text-[13.5px] sm:text-sm leading-[1.95]">
+              <p className="mt-6 md:mt-8 pt-5 border-t border-[#06b6d4]/25 text-[#06b6d4] text-[13.5px] sm:text-sm leading-[1.95]">
                 {renderPara(t.seeking)}
               </p>
             </div>
