@@ -38,6 +38,7 @@ const About = ({ lang }: { lang: "ar" | "en" }) => {
 
   const content = {
     en: {
+      photoAlt: "Mohamed Ibrahem",
       tag: "ABOUT ME",
       title: "Mohamed",
       highlight: "Ibrahem",
@@ -54,6 +55,7 @@ const About = ({ lang }: { lang: "ar" | "en" }) => {
       ]
     },
     ar: {
+      photoAlt: "محمد إبراهيم",
       tag: "من أنا",
       title: "محمد",
       highlight: "إبراهيم",
@@ -113,15 +115,30 @@ const About = ({ lang }: { lang: "ar" | "en" }) => {
         <div
           className={`relative bg-[#0a0a0b] border border-[#06b6d4]/30 rounded-[1.5rem] p-5 sm:p-8 md:max-w-3xl md:mx-auto shadow-[0_0_20px_rgba(6,182,212,0.15)] ${step(2)}`}
         >
-          <div className="max-w-[62ch] mx-auto">
-          <p className="text-gray-200 text-[15px] sm:text-base leading-relaxed mb-4">{t.lead}</p>
-          <div className="space-y-4">
-            {t.body.map((para, i) => (
-              <p key={i} className="text-gray-400 text-sm leading-relaxed">
-                {renderPara(para)}
-              </p>
-            ))}
-          </div>
+          <div className="md:grid md:grid-cols-[minmax(0,290px)_minmax(0,1fr)] md:gap-8 md:items-start">
+            <div className="mx-auto w-[68%] max-w-[260px] mb-6 md:mb-0 md:w-full md:max-w-none">
+              <div className="relative">
+                <img
+                  src="/imges/about-scene.webp"
+                  alt={t.photoAlt}
+                  width={900}
+                  height={1125}
+                  loading="lazy"
+                  decoding="async"
+                  className="block w-full h-auto"
+                />
+              </div>
+            </div>
+            <div className="max-w-[62ch] md:max-w-none mx-auto">
+              <p className="text-gray-200 text-[15px] sm:text-base leading-relaxed mb-4">{t.lead}</p>
+              <div className="space-y-4">
+                {t.body.map((para, i) => (
+                  <p key={i} className="text-gray-400 text-sm leading-relaxed">
+                    {renderPara(para)}
+                  </p>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
 
