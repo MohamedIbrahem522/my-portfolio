@@ -105,7 +105,7 @@ const About = ({ lang }: { lang: "ar" | "en" }) => {
         <div
           className={`relative bg-[#0a0a0b] border border-[#06b6d4]/30 rounded-[1.5rem] p-5 sm:p-8 md:max-w-4xl md:mx-auto shadow-[0_0_20px_rgba(6,182,212,0.15)] ${step(2)}`}
         >
-          <div className="md:grid md:grid-cols-[minmax(0,280px)_minmax(0,1fr)] md:items-start md:gap-9">
+          <div className="md:grid md:grid-cols-[minmax(0,185px)_minmax(0,1fr)] md:items-start md:gap-9">
             <div className="w-full mb-6 md:mb-0">
               <div className="relative">
                 <img
@@ -115,7 +115,7 @@ const About = ({ lang }: { lang: "ar" | "en" }) => {
                   height={1451}
                   loading="lazy"
                   decoding="async"
-                  className="block w-full h-auto [mask-image:linear-gradient(to_bottom,#000_88%,transparent_100%),linear-gradient(to_top,#000_95%,transparent_100%),linear-gradient(to_right,#000_90%,transparent_100%),linear-gradient(to_left,#000_90%,transparent_100%)] [mask-composite:intersect]"
+                  className="block w-full h-auto [mask-image:linear-gradient(to_bottom,#000_88%,transparent_100%),linear-gradient(to_top,#000_95%,transparent_100%),linear-gradient(to_right,#000_90%,transparent_100%),linear-gradient(to_left,#000_90%,transparent_100%)] [mask-composite:intersect] md:[mask-image:radial-gradient(ellipse_74%_74%_at_50%_40%,#000_44%,transparent_100%)]"
                 />
               </div>
             </div>
