@@ -125,7 +125,7 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
         <div 
           ref={scrollRef}
           onScroll={handleScroll}
-          className="flex md:grid md:grid-cols-3 overflow-x-auto md:overflow-visible no-scrollbar snap-x snap-mandatory gap-8 md:gap-10 pb-10 md:pb-0"
+          className="flex md:grid md:grid-cols-2 overflow-x-auto md:overflow-visible no-scrollbar snap-x snap-mandatory gap-6 md:gap-6 pb-10 md:pb-0"
         >
           {t.projects.map((project, idx) => {
             const shots = "shots" in project ? project.shots : undefined;
@@ -136,11 +136,11 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: idx * 0.1 }}
-              className={`min-w-[85vw] md:min-w-full snap-center group relative h-full ${shots ? "md:col-span-3" : ""}`}
+              className={`min-w-[85vw] md:min-w-full snap-center group relative h-full ${shots ? "md:col-span-1" : "md:col-span-1"}`}
             >
               <div className="absolute inset-0 bg-cyan-500/10 blur-2xl rounded-[2.5rem] opacity-60 md:group-hover:opacity-100 md:group-hover:bg-cyan-500/20 transition-all duration-700"></div>
               
-              <div className="relative flex flex-col h-full bg-[#080808]/90 backdrop-blur-2xl border border-cyan-500/30 rounded-[2.5rem] p-8 transition-all duration-500 md:group-hover:border-cyan-500 md:group-hover:shadow-[0_0_40px_rgba(6,182,212,0.3)] md:group-hover:-translate-y-3 overflow-hidden">
+              <div className="relative flex flex-col h-full bg-[#080808]/90 backdrop-blur-2xl border border-cyan-500/30 rounded-[2rem] p-5 md:p-6 transition-all duration-500 md:group-hover:border-cyan-500 md:group-hover:shadow-[0_0_40px_rgba(6,182,212,0.3)] md:group-hover:-translate-y-3 overflow-hidden">
                 
                 <div className="mb-6 flex items-center gap-2">
                   <span className="relative flex h-2 w-2">
@@ -150,25 +150,28 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
                   <span className="text-[10px] font-black text-cyan-400/80 tracking-[0.15em] uppercase">{project.category}</span>
                 </div>
 
-                <div className={shots ? "flex flex-col gap-6 lg:gap-8" : "contents"}>
+                <div className={shots ? "flex flex-col gap-4 lg:gap-5" : "contents"}>
                   {shots && (
-                  <div className="w-full">
-                    <div className="relative overflow-hidden rounded-2xl border border-cyan-500/20 bg-black/40 shadow-[0_0_20px_rgba(6,182,212,0.12)] aspect-[1400/775]">
-                      <img src={shots[0].src} alt={project.title} loading="lazy" className="block w-full h-full object-cover" />
-                    </div>
+                  <div className="w-full flex justify-center">
+                    <img
+                      src={shots[0].src}
+                      alt={project.title}
+                      loading="lazy"
+                      className="block h-auto w-auto max-w-full max-h-[210px] md:max-h-[300px] rounded-2xl border border-cyan-500/20 bg-black/40 shadow-[0_0_20px_rgba(6,182,212,0.12)]"
+                    />
                   </div>
                   )}
                   <div className={shots ? "flex flex-col" : "contents"}>
-                    <div className="relative mb-6">
+                    <div className="relative mb-4">
                       <div className="absolute inset-0 bg-cyan-500/20 blur-xl rounded-full opacity-50"></div>
-                      <div className="relative w-14 h-14 bg-black border border-cyan-500/40 rounded-2xl flex items-center justify-center text-cyan-400 md:group-hover:text-black md:group-hover:bg-cyan-500 transition-all duration-500 shadow-[0_0_20px_rgba(6,182,212,0.2)]">
+                      <div className="relative w-11 h-11 bg-black border border-cyan-500/40 rounded-2xl flex items-center justify-center text-cyan-400 md:group-hover:text-black md:group-hover:bg-cyan-500 transition-all duration-500 shadow-[0_0_20px_rgba(6,182,212,0.2)]">
                         {project.icon}
                       </div>
                     </div>
 
                     <div className="flex-grow text-start">
-                      <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 mb-4">
-                        <h3 className="text-xl md:text-2xl text-white font-bold md:group-hover:text-cyan-400 transition-colors leading-tight">{project.title}</h3>
+                      <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 mb-3">
+                        <h3 className="text-lg md:text-xl text-white font-bold md:group-hover:text-cyan-400 transition-colors leading-tight">{project.title}</h3>
                         <div className="flex w-full flex-wrap items-center justify-end gap-x-3 gap-y-1 md:w-auto">
                           {"live" in project && project.live && (
                             <a href={project.live} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-cyan-400 hover:text-cyan-200 transition-colors tracking-widest uppercase">
@@ -182,16 +185,16 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
                           )}
                         </div>
                       </div>
-                      <p className="text-gray-400 text-sm leading-relaxed mb-8 font-medium opacity-80 md:group-hover:opacity-100">{project.desc}</p>
+                      <p className="text-gray-400 text-xs md:text-sm leading-relaxed mb-0 font-medium opacity-80 md:group-hover:opacity-100">{project.desc}</p>
                     </div>
 
-                    <div className="flex flex-wrap gap-2 mb-10 mt-auto">
+                    <div className="flex flex-wrap gap-2 mt-4">
                       {project.tech.map((tag, i) => (
                         <span key={i} className="px-3 py-1 bg-cyan-500/5 border border-cyan-500/20 rounded-lg text-[10px] text-cyan-200/70 font-bold md:group-hover:border-cyan-500/50 md:group-hover:text-cyan-100 transition-all">{tag}</span>
                       ))}
                     </div>
 
-                    <div className="flex items-center justify-between gap-3 pt-4 mt-6 border-t border-white/5">
+                    <div className="flex items-center justify-between gap-3 pt-3 mt-4 border-t border-white/5">
                       {"repo" in project && project.repo ? (
                         <>
                           <a href={project.repo} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-cyan-400 hover:text-cyan-200 transition-colors tracking-widest uppercase">
