@@ -36,7 +36,7 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/pc-store-04-home-en.webp", caption: "Same home page after switching the language to English (LTR)" }
         ], },
         { repo: "https://github.com/MohamedIbrahem522/GradProjectYOLOv8-ArEn", live: "https://gradprojectyolov8-aren.pages.dev/live", liveLabel: "Live demo", title: "Graduation Project (YOLOv8)", category: "Computer Vision Demo", tech: ["Python", "FastAPI", "YOLOv8", "PyTorch"], icon: <GraduationCap size={22} />, desc: "A live page for my graduation project: upload a photo or turn on the camera and YOLOv8 draws a box around every object it finds, with labels in Arabic or English. The model is the graduation-project one, not a trained production model, and the first visit downloads it, about 13 MB, then the browser caches it and detection runs there." , shots: [
-          { src: "/imges/yolo-01-live.webp", caption: "The live camera demo: the model runs in the browser and boxes the bus and three people as they move" },
+          { src: "/imges/yolo-03-live.webp", caption: "The demo page: YOLOv8 draws its boxes on the sample photo, the bus and three people" },
           { src: "/imges/yolo-02-output.webp", caption: "The annotated image the API returns for that photo: boxes drawn by YOLOv8 on the original" }
         ], },
         { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar E-Commerce API", category: "Backend API", tech: ["Node.js", "Express.js", "MongoDB", "JWT", "Cloudinary"], icon: <Layers size={22} />, desc: "Backend only, no shop UI and no live demo: a REST API for a store with JWT and Google sign-in, email/OTP verification, and categories, products, users, reviews and orders, plus image uploads and transactional email. It needs a MongoDB instance to run. The repo also carries a small landing page describing the endpoints." , shots: [
@@ -50,7 +50,7 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/movie-ar-04-mobile.webp", caption: "Home on a phone, 390px wide" }
         ], },
         { repo: "https://github.com/MohamedIbrahem522/Book-Store", live: "https://book-store-7gck.vercel.app/", liveLabel: "Live demo", title: "Book Store", category: "Arabic Bookshop", tech: ["HTML", "CSS", "JavaScript"], icon: <Rocket size={22} />, desc: "Arabic-first bookshop: a featured pick with discount pricing, a 26-book catalogue with category and price filters, a book page with stock and add-to-cart, a cart that persists in the browser, and a light and dark theme. Static front end, no backend." , shots: [
-          { src: "/imges/book-ar-04-dark.webp", caption: "Home in the dark theme: the featured book and offers" },
+          { src: "/imges/book-ar-05-home.webp", caption: "Home in Arabic RTL: the featured book, search and the category bar" },
           { src: "/imges/book-ar-01-home.webp", caption: "Home in the light theme" },
           { src: "/imges/book-ar-02-catalogue.webp", caption: "Catalogue: all 26 books with category filters" },
           { src: "/imges/book-ar-03-book.webp", caption: "Book page: price, stock and add to cart" }
@@ -75,7 +75,7 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/pc-store-04-home-en.webp", caption: "نفس الصفحة الرئيسية بعد التبديل للإنجليزية (LTR)" }
         ], },
         { repo: "https://github.com/MohamedIbrahem522/GradProjectYOLOv8-ArEn", live: "https://gradprojectyolov8-aren.pages.dev/live", liveLabel: "نسخة تجريبية مباشرة", title: "مشروع التخرج (YOLOv8)", category: "ديمو رؤية حاسوبية", tech: ["Python", "FastAPI", "YOLOv8", "PyTorch"], icon: <GraduationCap size={22} />, desc: "صفحة مباشرة لمشروع تخرجي: ارفع صورة أو شغّل الكاميرا، وYOLOv8 يرسم مربعًا حول كل جسم يجده ويكتب اسمه عربي أو إنجليزي. الموديل هو موديل مشروع التخرج، مش موديل إنتاج مدرَّب، وأول زيارة بتنزّله (حوالي 13 ميجابايت) وبعدها المتصفح بيحتفظ بيه والكشف بيتم عليه." , shots: [
-          { src: "/imges/yolo-01-live.webp", caption: "الديمو المباشر بالكاميرا: الموديل شغال جوه المتصفح وبيرسم المربعات على الأتوبيس وثلاثة أشخاص وهم بيتحركوا" },
+          { src: "/imges/yolo-03-live.webp", caption: "صفحة الديمو: YOLOv8 بيرسم المربعات على الصورة التجريبية، الأتوبيس وثلاثة أشخاص" },
           { src: "/imges/yolo-02-output.webp", caption: "الصورة اللي الـ API بيرجعها لنفس الصورة: مربعات YOLOv8 مرسومة على الأصل" }
         ], },
         { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar (API لمتجر إلكتروني)", category: "واجهة برمجية خلفية", tech: ["Node.js", "Express.js", "MongoDB", "JWT", "Cloudinary"], icon: <Layers size={22} />, desc: "خلفية فقط، بدون واجهة متجر وبدون نسخة تجريبية: واجهة REST لمتجر فيها JWT وتسجيل بجوجل وتحقق بالبريد ورمز OTP، وأقسام ومنتجات ومستخدمين وتقييمات وطلبات، مع رفع الصور والبريد التلقائي. تحتاج قاعدة MongoDB لتعمل، وفي الريبو صفحة هبوط صغيرة بتوصف نقاط النهاية." , shots: [
@@ -89,7 +89,7 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/movie-ar-04-mobile.webp", caption: "الرئيسية على الموبايل بعرض 390 بكسل" }
         ], },
         { repo: "https://github.com/MohamedIbrahem522/Book-Store", live: "https://book-store-7gck.vercel.app/", liveLabel: "نسخة تجريبية مباشرة", title: "متجر الكتب Book Store", category: "مكتبة عربية", tech: ["HTML", "CSS", "JavaScript"], icon: <Rocket size={22} />, desc: "مكتبة عربية: كتاب مميز بخصم، وفهرس فيه 26 كتابًا مع فلاتر للأقسام والسعر، وصفحة كتاب فيها المخزون والشراء، وسلة محفوظة في المتصفح، ووضع نهاري وليلي. واجهة ثابتة بدون خادم." , shots: [
-          { src: "/imges/book-ar-04-dark.webp", caption: "الرئيسية في الوضع الليلي" },
+          { src: "/imges/book-ar-05-home.webp", caption: "الرئيسية بالعربي (RTL): الكتاب المميز والبحث وشريط الأقسام" },
           { src: "/imges/book-ar-01-home.webp", caption: "الرئيسية في الوضع الفاتح" },
           { src: "/imges/book-ar-02-catalogue.webp", caption: "كل الكتب: 26 كتابًا مع فلاتر الأقسام" },
           { src: "/imges/book-ar-03-book.webp", caption: "صفحة كتاب: السعر والمخزون والشراء" }
