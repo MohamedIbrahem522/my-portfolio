@@ -37,12 +37,12 @@ const Hero = ({ lang, t, userData }: any) => {
           </h1>
 
           {/* تأثير الكتابة (Typing Effect) */}
-          <div className="mt-6 mb-8 w-fit mx-auto lg:mx-0 overflow-hidden">
+          <div className="mt-6 mb-8 max-w-full mx-auto lg:mx-0">
             <p 
-              className={`font-bold text-lg sm:text-xl md:text-2xl lg:text-3xl tracking-wide font-cairo text-white animate-typing whitespace-nowrap overflow-hidden 
+              className={`font-bold text-base sm:text-xl md:text-2xl lg:text-3xl tracking-wide font-cairo text-white animate-caret 
               ${isAr ? 'border-l-4 pl-2' : 'border-r-4 pr-2'} border-[#06b6d4]`}
             >
-              {isAr ? "مطور باك إند وفل ستاك | Node.js" : "Junior Backend / Full-Stack | Node.js"}
+              {isAr ? "مطور فُل ستاك (MERN) | React.js، Node.js" : "Full-Stack Developer (MERN) | React.js & Node.js"}
             </p>
           </div>
 
@@ -116,10 +116,8 @@ const Hero = ({ lang, t, userData }: any) => {
           from, to { border-color: transparent }
           50% { border-color: #06b6d4; }
         }
-        .animate-typing {
-          animation: 
-            typing 6s steps(45, end) infinite alternate,
-            blink-caret .75s step-end infinite;
+        .animate-caret {
+          animation: blink-caret .75s step-end infinite;
         }
         @keyframes float-slow {
           0%, 100% { transform: translateY(0) rotate(0); }

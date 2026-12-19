@@ -9,9 +9,7 @@ interface NavbarProps {
 }
 
 const roles = [
-  { ar: "مطور واجهات أمامية (React)", en: "Front-end (React)" },
-  { ar: "مطور خلفية برمجية (Node.js)", en: "Back-end (Node.js)" },
-  { ar: "مطور ويب متكامل (Full Stack)", en: "Full Stack Developer" },
+  { ar: "مطور فُل ستاك (MERN)", en: "FULL-STACK (MERN)" },
 ];
 
 const Navbar: React.FC<NavbarProps> = ({ lang, setLang, t }) => {
@@ -89,17 +87,17 @@ const Navbar: React.FC<NavbarProps> = ({ lang, setLang, t }) => {
                   <span className="absolute bottom-0 left-0 w-full h-[1.5px] bg-[#06b6d4] -translate-x-[110%] group-hover:translate-x-0 transition-transform duration-500"></span>
                 </span>
               </div>
-              <div className="h-4 overflow-hidden mt-1 px-1.5 bg-white/5 rounded border border-white/5 relative">
+              <div className="h-5 overflow-hidden mt-1 px-1.5 bg-white/5 rounded border border-white/5 relative">
   <div 
     className="flex flex-col transition-all duration-500 ease-in-out"
     style={{ 
-      transform: `translateY(-${roleIndex * 16}px)`, // هنا الـ 16px هي بالظبط الـ h-4
+      transform: `translateY(-${roleIndex * 20}px)`, // 20px = h-5
     }}
   >
     {roles.map((role, i) => (
       <div
         key={i}
-        className="h-4 flex items-center shrink-0" // shrink-0 عشان مفيش كلمة تضغط التانية
+        className="h-5 flex items-center shrink-0" // shrink-0 عشان مفيش كلمة تضغط التانية
       >
         <span className="text-[7px] md:text-[9px] font-bold text-gray-400 uppercase tracking-widest leading-none block">
           {role[lang]}

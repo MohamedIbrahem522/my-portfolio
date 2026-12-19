@@ -167,7 +167,24 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
                     </div>
 
                     <div className="flex-grow text-start">
-                      <h3 className="text-2xl text-white font-bold mb-4 md:group-hover:text-cyan-400 transition-colors leading-tight">{project.title}</h3>
+                      <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 mb-4">
+                        <h3 className="text-xl md:text-2xl text-white font-bold md:group-hover:text-cyan-400 transition-colors leading-tight">{project.title}</h3>
+                        <div className="flex w-full flex-wrap items-center justify-end gap-x-3 gap-y-1 md:w-auto">
+                          {"live" in project && project.live && (
+                            <a href={project.live} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-cyan-400 hover:text-cyan-200 transition-colors tracking-widest uppercase">
+                              {project.liveLabel ? project.liveLabel : (isAr ? "الموقع الحي" : "Live")}
+                            </a>
+                          )}
+                          <a href={project.repo} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-cyan-400 hover:text-cyan-200 transition-colors tracking-widest uppercase">
+                            GitHub
+                          </a>
+                          {"extra" in project && project.extra && (
+                            <a href={project.extra.href} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-cyan-400/80 hover:text-cyan-300 tracking-widest uppercase">
+                              {project.extra.label} ↗
+                            </a>
+                          )}
+                        </div>
+                      </div>
                       <p className="text-gray-400 text-sm leading-relaxed mb-8 font-medium opacity-80 md:group-hover:opacity-100">{project.desc}</p>
                     </div>
 
@@ -175,26 +192,6 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
                       {project.tech.map((tag, i) => (
                         <span key={i} className="px-3 py-1 bg-cyan-500/5 border border-cyan-500/20 rounded-lg text-[10px] text-cyan-200/70 font-bold md:group-hover:border-cyan-500/50 md:group-hover:text-cyan-100 transition-all">{tag}</span>
                       ))}
-                    </div>
-
-                    <div className="pt-6 border-t border-white/10">
-                      {"live" in project && project.live && (
-                        <a href={project.live} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between group/live w-full px-2 mb-3">
-                          <span className="text-[11px] font-black text-cyan-400 md:group-hover/live:text-cyan-300 transition-colors tracking-widest uppercase">{project.liveLabel ? project.liveLabel : (isAr ? "زيارة الموقع الحي" : "Live Site")}</span>
-                          <div className="w-10 h-10 rounded-full bg-cyan-500 border border-cyan-400 flex items-center justify-center text-black transition-all duration-500 md:group-hover/live:scale-110">
-                            <ExternalLink size={18} />
-                          </div>
-                        </a>
-                      )}
-                      <a href={project.repo} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between group/btn w-full px-2">
-                        <span className="text-[11px] font-black text-gray-500 md:group-hover/btn:text-cyan-400 transition-colors tracking-widest uppercase">View Project</span>
-                        <div className="w-10 h-10 rounded-full bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 md:group-hover/btn:bg-cyan-500 md:group-hover/btn:text-black transition-all duration-500 md:group-hover/btn:rotate-[360deg]">
-                          <Github size={18} />
-                        </div>
-                      </a>
-                      {"extra" in project && project.extra && (
-                        <a href={project.extra.href} target="_blank" rel="noopener noreferrer" className="block mt-3 px-2 text-[11px] font-black text-cyan-400/80 hover:text-cyan-300 tracking-widest uppercase">{project.extra.label} ↗</a>
-                      )}
                     </div>
                   </div>
 
