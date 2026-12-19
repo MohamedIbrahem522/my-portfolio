@@ -23,7 +23,7 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
       title: "FEATURED",
       highlight: "WORKS",
       projects: [
-        { repo: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Backend", extra: { label: "Frontend repo", href: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Frontend" }, live: "https://shop-from-dubai-frontend.pages.dev/", title: "Shop From Dubai", category: "Freelance Client Project", tech: ["Node.js", "Express.js", "MongoDB", "Cloudinary", "JWT"], icon: <ShoppingBag size={22} />, desc: "Arabic (RTL) e-commerce store built for a client: REST API, JWT admin dashboard, products, categories, reviews and Cloudinary image uploads." , shots: [
+        { repo: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Backend", extra: { label: "Frontend repo", href: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Frontend" }, details: "/projects/shop-from-dubai", live: "https://shop-from-dubai-frontend.pages.dev/", title: "Shop From Dubai", category: "Freelance Client Project", tech: ["Node.js", "Express.js", "MongoDB", "Cloudinary", "JWT"], icon: <ShoppingBag size={22} />, desc: "Arabic (RTL) e-commerce store built for a client: REST API, JWT admin dashboard, products, categories, reviews and Cloudinary image uploads." , shots: [
           { src: "/imges/cover-sfd.webp", caption: "Storefront home page, Arabic RTL layout" },
           { src: "/imges/shop-from-dubai-02-categories.webp", caption: "Category browsing with filters and product grid" },
           { src: "/imges/shop-from-dubai-03-product.webp", caption: "Product detail with price, gallery and WhatsApp purchase" },
@@ -62,7 +62,7 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
       title: "أبـرز",
       highlight: "الأعـمـال",
       projects: [
-        { repo: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Backend", extra: { label: "ريبو الواجهة", href: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Frontend" }, live: "https://shop-from-dubai-frontend.pages.dev/", title: "Shop From Dubai", category: "مشروع لعميل", tech: ["Node.js", "Express.js", "MongoDB", "Cloudinary", "JWT"], icon: <ShoppingBag size={22} />, desc: "متجر إلكتروني عربي (RTL) تم بناؤه لعميل: واجهة REST API، لوحة تحكم بمصادقة JWT، منتجات وتصنيفات وتقييمات ورفع صور عبر Cloudinary." , shots: [
+        { repo: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Backend", extra: { label: "ريبو الواجهة", href: "https://github.com/MohamedIbrahem522/Shop-From-Dubai-Frontend" }, details: "/projects/shop-from-dubai", live: "https://shop-from-dubai-frontend.pages.dev/", title: "Shop From Dubai", category: "مشروع لعميل", tech: ["Node.js", "Express.js", "MongoDB", "Cloudinary", "JWT"], icon: <ShoppingBag size={22} />, desc: "متجر إلكتروني عربي (RTL) تم بناؤه لعميل: واجهة REST API، لوحة تحكم بمصادقة JWT، منتجات وتصنيفات وتقييمات ورفع صور عبر Cloudinary." , shots: [
           { src: "/imges/cover-sfd.webp", caption: "الصفحة الرئيسية للمتجر بواجهة عربية (RTL)" },
           { src: "/imges/shop-from-dubai-02-categories.webp", caption: "تصفح التصنيفات مع الفلاتر وشبكة المنتجات" },
           { src: "/imges/shop-from-dubai-03-product.webp", caption: "تفاصيل المنتج: السعر والمعرض والشراء عبر واتساب" },
@@ -173,6 +173,11 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
                           {"live" in project && project.live && (
                             <a href={project.live} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-cyan-400 hover:text-cyan-200 transition-colors tracking-widest uppercase">
                               {project.liveLabel ? project.liveLabel : (isAr ? "الموقع الحي" : "Live")}
+                            </a>
+                          )}
+                          {"details" in project && (project as any).details && (
+                            <a href={(project as any).details} className="text-[10px] font-black text-white hover:text-cyan-200 transition-colors tracking-widest uppercase">
+                              {isAr ? "تفاصيل المشروع" : "Project details"}
                             </a>
                           )}
                           <a href={project.repo} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-cyan-400 hover:text-cyan-200 transition-colors tracking-widest uppercase">
