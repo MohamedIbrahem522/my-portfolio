@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState, useRef } from "react";
-import { Monitor, Database, Cpu, Terminal, Wrench } from "lucide-react";
+import { Monitor, Database, Cpu, Terminal } from "lucide-react";
 
 interface SkillsProps {
   lang: "ar" | "en";
@@ -29,8 +29,7 @@ const Skills = ({ lang }: SkillsProps) => {
       groups: [
         { title: "Frontend", icon: <Monitor size={22} />, skills: ["HTML5", "CSS3", "JavaScript", "TypeScript", "React.js", "Next.js", "Tailwind CSS"] },
         { title: "Backend", icon: <Database size={22} />, skills: ["Node.js", "Express.js", "MongoDB", "MySQL", "JWT", "REST APIs"] },
-        { title: "AI", icon: <Cpu size={22} />, skills: ["YOLO v8", "OpenCV", "Python", "Numpy & Pandas"] },
-        { title: "Tools", icon: <Wrench size={22} />, skills: ["Git", "GitHub", "Postman"] }
+        { title: "AI & Tools", icon: <Cpu size={22} />, skills: ["YOLO v8", "OpenCV", "Python", "Numpy & Pandas", "Git", "GitHub", "Postman"] }
       ]
     },
     ar: {
@@ -40,8 +39,7 @@ const Skills = ({ lang }: SkillsProps) => {
       groups: [
         { title: "تطوير الواجهات", icon: <Monitor size={22} />, skills: ["HTML5", "CSS3", "JavaScript", "TypeScript", "React.js", "Next.js", "Tailwind CSS"] },
         { title: "الأنظمة الخلفية", icon: <Database size={22} />, skills: ["Node.js", "Express.js", "MongoDB", "MySQL", "JWT", "REST APIs"] },
-        { title: "الذكاء الاصطناعي", icon: <Cpu size={22} />, skills: ["YOLO v8", "OpenCV", "Python", "Numpy & Pandas"] },
-        { title: "الأدوات", icon: <Wrench size={22} />, skills: ["Git", "GitHub", "Postman"] }
+        { title: "الذكاء الاصطناعي والأدوات", icon: <Cpu size={22} />, skills: ["YOLO v8", "OpenCV", "Python", "Numpy & Pandas", "Git", "GitHub", "Postman"] }
       ]
     }
   };
@@ -69,7 +67,7 @@ const Skills = ({ lang }: SkillsProps) => {
         </h2>
 
         {/* Responsive Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {t.groups.map((group, idx) => (
             <div 
               key={idx} 
