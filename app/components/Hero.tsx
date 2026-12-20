@@ -1,10 +1,59 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { ArrowRight, FolderGit2, MousePointer2 } from "lucide-react";
 
 const Hero = ({ lang, t, userData }: any) => {
   const isAr = lang === "ar";
+
+  // سطر الدور بيتكتب ويتشال زي الأول. النص الكامل بيتحجز في نسخة شفافة
+  // تحته عشان الطول ما يتغيرش والزرار ما تنطش، والقارئ الشاشي يقرا السطر مرة واحدة.
+  const roleLine = isAr
+    ? "مطور فُل ستاك (MERN) | React.js، Node.js"
+    : "Full-Stack Developer (MERN) | React.js & Node.js";
+  const [typed, setTyped] = useState(roleLine);
+
+  useEffect(() => {
+    const reduced =
+      typeof window !== "undefined" &&
+      window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    if (reduced) {
+      setTyped(roleLine);
+      return;
+    }
+    let cancelled = false;
+    let timer: ReturnType<typeof setTimeout>;
+    let count = roleLine.length;
+    let typing = false;
+    const step = () => {
+      if (cancelled) return;
+      if (typing) {
+        count += 1;
+        setTyped(roleLine.slice(0, count));
+        if (count >= roleLine.length) {
+          typing = false;
+          timer = setTimeout(step, 2600);
+          return;
+        }
+        timer = setTimeout(step, 45);
+        return;
+      }
+      count -= 1;
+      setTyped(roleLine.slice(0, Math.max(count, 0)));
+      if (count <= 0) {
+        count = 0;
+        typing = true;
+        timer = setTimeout(step, 800);
+        return;
+      }
+      timer = setTimeout(step, 18);
+    };
+    timer = setTimeout(step, 2000);
+    return () => {
+      cancelled = true;
+      clearTimeout(timer);
+    };
+  }, [roleLine]);
 
   return (
     <section
@@ -36,13 +85,20 @@ const Hero = ({ lang, t, userData }: any) => {
             )}
           </h1>
 
-          {/* تأثير الكتابة (Typing Effect) */}
-          <div className="mt-6 mb-8 max-w-full mx-auto lg:mx-0">
-            <p 
-              className={`font-bold text-base sm:text-xl md:text-2xl lg:text-3xl tracking-wide font-cairo text-white animate-caret 
-              ${isAr ? 'border-l-4 pl-2' : 'border-r-4 pr-2'} border-[#06b6d4]`}
+          {/* سطر الدور: بيتكتب ويتشال، والمساحة محجوزة عشان مفيش نطة */}
+          <div
+            className={`relative mt-6 mb-8 max-w-full mx-auto lg:mx-0 ${isAr ? "border-l-4" : "border-r-4"} border-[#06b6d4]`}
+          >
+            <p
+              className={`font-bold text-base sm:text-xl md:text-2xl lg:text-3xl tracking-wide font-cairo text-transparent select-none ${isAr ? "pl-2" : "pr-2"}`}
             >
-              {isAr ? "مطور فُل ستاك (MERN) | React.js، Node.js" : "Full-Stack Developer (MERN) | React.js & Node.js"}
+              {roleLine}
+            </p>
+            <p
+              aria-hidden="true"
+              className={`absolute inset-0 font-bold text-base sm:text-xl md:text-2xl lg:text-3xl tracking-wide font-cairo text-white ${isAr ? "pl-2" : "pr-2"}`}
+            >
+              {typed}
             </p>
           </div>
 
@@ -55,13 +111,13 @@ const Hero = ({ lang, t, userData }: any) => {
           </div>
 
           {/* أزرار التفاعل */}
-          <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 sm:gap-6 font-cairo">
-            <a href="#Contact" className="w-full sm:w-auto group flex items-center justify-center gap-2 bg-[#06b6d4] text-white px-8 py-4 rounded-2xl font-bold text-sm transition-all hover:scale-105 shadow-[0_10px_30px_rgba(6,182,212,0.4)]">
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3 font-cairo">
+            <a href="#Contact" className="w-full sm:w-auto group inline-flex items-center justify-center gap-2 h-12 px-6 rounded-xl bg-[#06b6d4] text-white font-bold text-sm transition-colors hover:bg-[#0891b2]">
               {t.hero.contactBtn}
-              <ArrowRight size={18} className={`${isAr ? "rotate-180 group-hover:-translate-x-1" : "group-hover:translate-x-1"} transition-transform`} />
+              <ArrowRight size={16} className={`${isAr ? "rotate-180" : ""}`} />
             </a>
-            <a href="#Projects" className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 rounded-2xl border border-[#06b6d4]/40 text-cyan-300 font-bold text-sm hover:bg-[#06b6d4]/10 transition-all">
-              <FolderGit2 size={18} /> {isAr ? "شوف مشاريعي" : "View My Projects"}
+            <a href="#Projects" className="w-full sm:w-auto inline-flex items-center justify-center gap-2 h-12 px-6 rounded-xl border border-[#06b6d4]/40 text-cyan-300 font-bold text-sm transition-colors hover:bg-[#06b6d4]/10 hover:border-[#06b6d4]/70">
+              <FolderGit2 size={16} /> {isAr ? "شوف مشاريعي" : "View My Projects"}
             </a>
           </div>
         </div>
