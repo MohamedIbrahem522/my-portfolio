@@ -16,7 +16,8 @@ const WA_LINK = {
 };
 
 export default function Home() {
-  const [lang, setLang] = useState<"ar" | "en">("ar");
+  // English is the default for first-time visitors; Arabic stays one tap away.
+  const [lang, setLang] = useState<"ar" | "en">("en");
 
   const content = {
     en: {
