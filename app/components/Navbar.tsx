@@ -1,6 +1,6 @@
 "use client";
 import React, { useState, useEffect, useRef } from "react";
-import { Menu, X, Globe, Sun, Moon, Download } from "lucide-react";
+import { Menu, X, Globe, Sun, Moon } from "lucide-react";
 
 interface NavbarProps {
   lang: "ar" | "en";
@@ -174,17 +174,6 @@ const Navbar: React.FC<NavbarProps> = ({ lang, setLang, t }) => {
               </span>
             </button>
 
-            <a
-              href="/CV.pdf"
-              download
-              aria-label={t.hero?.cvBtn ?? "Download CV"}
-              title={t.hero?.cvBtn ?? "Download CV"}
-              className="hidden md:flex items-center gap-1.5 px-3 lg:px-4 py-2 shrink-0 rounded-full bg-[#06b6d4]/10 border border-[#06b6d4]/40 hover:border-[#06b6d4] hover:bg-[#06b6d4]/20 transition-all duration-500 shadow-sm group/cv"
-            >
-              <Download size={14} className="text-[#06b6d4] group-hover/cv:translate-y-0.5 transition-transform duration-300" />
-              <span className="text-[10px] md:text-[11px] font-black text-white tracking-widest uppercase">CV</span>
-            </a>
-
             <button className="md:hidden p-2 text-white hover:text-[#06b6d4]" onClick={() => setIsMenuOpen(!isMenuOpen)}>
               {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
             </button>
@@ -207,15 +196,6 @@ const Navbar: React.FC<NavbarProps> = ({ lang, setLang, t }) => {
               {item.name}
             </button>
           ))}
-          <a
-            href="/CV.pdf"
-            download
-            onClick={() => setIsMenuOpen(false)}
-            className="w-full flex items-center justify-center gap-2 py-4 text-[11px] font-black uppercase tracking-[0.2em] text-gray-300 hover:text-[#06b6d4] hover:bg-white/5 rounded-[1.5rem] transition-all"
-          >
-            <Download size={14} className="text-[#06b6d4]" />
-            {t.hero?.cvBtn ?? "Download CV"}
-          </a>
         </div>
       </div>
     </nav>
