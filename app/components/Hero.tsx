@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { ArrowRight, Download, FolderGit2, MousePointer2 } from "lucide-react";
+import { ArrowRight, FolderGit2, MousePointer2 } from "lucide-react";
 
 const Hero = ({ lang, t, userData }: any) => {
   const isAr = lang === "ar";
@@ -62,9 +62,6 @@ const Hero = ({ lang, t, userData }: any) => {
             </a>
             <a href="#Projects" className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 rounded-2xl border border-[#06b6d4]/40 text-cyan-300 font-bold text-sm hover:bg-[#06b6d4]/10 transition-all">
               <FolderGit2 size={18} /> {isAr ? "شوف مشاريعي" : "View My Projects"}
-            </a>
-            <a href="/CV.pdf" className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 rounded-2xl border border-white/10 text-white font-bold text-sm hover:bg-white/5 transition-all">
-              <Download size={18} /> {t.hero.cvBtn}
             </a>
           </div>
         </div>
