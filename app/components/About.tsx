@@ -1,6 +1,7 @@
 "use client";
 import React, { useEffect, useRef, useState } from "react";
 import { Tajawal } from "next/font/google";
+import { Download } from "lucide-react";
 
 // Cairo draws an isolated waw as a loop with a descender, which reads like a Latin "g"
 // when the letter stands alone between two Latin words. This companion Arabic font
@@ -47,7 +48,8 @@ const About = ({ lang }: { lang: "ar" | "en" }) => {
         "I built Shop From Dubai, a working Arabic e-commerce store for a client, end to end: the front end, the backend, the database and the deployment.",
         "I trained 50+ students on Node.js at GDSC, Damhour University."
       ],
-      seeking: "I'm looking for a junior full-stack or backend role in Cairo or remote."
+      seeking: "I'm looking for a junior full-stack or backend role in Cairo or remote.",
+      cvBtn: "Download CV"
     },
     ar: {
       photoAlt: "محمد إبراهيم",
@@ -59,7 +61,8 @@ const About = ({ lang }: { lang: "ar" | "en" }) => {
         "بنيت متجر إلكتروني عربي شغال لعميل — Shop From Dubai — من الأول للآخر: الواجهة والباك إند وقاعدة البيانات والنشر.",
         "درّبت أكثر من 50 طالب على Node.js في GDSC جامعة دمهور."
       ],
-      seeking: "بدور على فرصة junior full-stack أو backend في القاهرة أو ريموت."
+      seeking: "بدور على فرصة junior full-stack أو backend في القاهرة أو ريموت.",
+      cvBtn: "تحميل الـ CV"
     }
   };
 
@@ -138,6 +141,15 @@ const About = ({ lang }: { lang: "ar" | "en" }) => {
               <p className="text-[#06b6d4] text-[13.5px] sm:text-sm leading-[1.95]">
                 {renderPara(t.seeking)}
               </p>
+              <div className="pt-1">
+                <a
+                  href="/CV.pdf"
+                  download
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-[#06b6d4]/40 text-[#06b6d4] text-[12.5px] sm:text-[13px] font-bold hover:bg-[#06b6d4]/10 hover:border-[#06b6d4] transition-all duration-300"
+                >
+                  <Download size={15} /> {t.cvBtn}
+                </a>
+              </div>
             </div>
           </div>
         </div>
