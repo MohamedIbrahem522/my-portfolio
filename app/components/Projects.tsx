@@ -39,7 +39,7 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/yolo-03-live.webp", caption: "The demo page: YOLOv8 draws its boxes on the sample photo, the bus and three people" },
           { src: "/imges/yolo-02-output.webp", caption: "The annotated image the API returns for that photo: boxes drawn by YOLOv8 on the original" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar E-Commerce API", category: "Backend API", tech: ["Node.js", "Express.js", "MongoDB", "JWT", "Cloudinary"], icon: <Layers size={22} />, desc: "Backend only, no shop UI and no live demo: a REST API for a store with JWT and Google sign-in, email/OTP verification, and categories, products, users, reviews and orders, plus image uploads and transactional email. It needs a MongoDB instance to run. The repo also carries a small landing page describing the endpoints." , shots: [
+        { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", live: "https://borobazar-api-demo.moibrahem522.workers.dev/", liveLabel: "Route demo", title: "BoroBazar E-Commerce API", category: "Backend API", tech: ["Node.js", "Express.js", "MongoDB", "JWT", "Cloudinary"], icon: <Layers size={22} />, desc: "Backend only, no shop UI: a REST API for a store with JWT and Google sign-in, email/OTP verification, and categories, products, users, reviews and orders, plus image uploads and transactional email. 31 integration tests run in GitHub Actions. The live demo is the same routes on an in-memory store, so you can call each one and see its status, timing and JSON." , shots: [
           { src: "/imges/cover-bazaar.webp", caption: "The API explorer page: what the API does, its status and the sample data" },
           { src: "/imges/bazaar-02-health.webp", caption: "GET /health on a demo run: an in-memory store, five categories and twelve products" }
         ], },
@@ -49,7 +49,7 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/movie-ar-03-search.webp", caption: "Search results for \"حرب\", 20 films on the first page" },
           { src: "/imges/movie-ar-04-mobile.webp", caption: "Home on a phone, 390px wide" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/Book-Store", live: "https://book-store-7gck.vercel.app/", liveLabel: "Live demo", title: "Book Store", category: "Arabic Bookshop", tech: ["HTML", "CSS", "JavaScript"], icon: <Rocket size={22} />, desc: "Arabic-first bookshop: a featured pick with discount pricing, a 26-book catalogue with category and price filters, a book page with stock and add-to-cart, a cart that persists in the browser, and a light and dark theme. Static front end, no backend." , shots: [
+        { repo: "https://github.com/MohamedIbrahem522/Book-Store", live: "https://mohamedibrahem522.github.io/Book-Store/", liveLabel: "Live demo", title: "Book Store", category: "Arabic Bookshop", tech: ["HTML", "CSS", "JavaScript"], icon: <Rocket size={22} />, desc: "Arabic-first bookshop: a featured pick with discount pricing, a 26-book catalogue with category and price filters, a book page with stock and add-to-cart, a cart that persists in the browser, and a light and dark theme. Static front end, no backend." , shots: [
           { src: "/imges/book-ar-05-home.webp", caption: "Home in Arabic RTL: the featured book, search and the category bar" },
           { src: "/imges/book-ar-01-home.webp", caption: "Home in the light theme" },
           { src: "/imges/book-ar-02-catalogue.webp", caption: "Catalogue: all 26 books with category filters" },
@@ -78,7 +78,7 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/yolo-03-live.webp", caption: "صفحة الديمو: YOLOv8 بيرسم المربعات على الصورة التجريبية، الأتوبيس وثلاثة أشخاص" },
           { src: "/imges/yolo-02-output.webp", caption: "الصورة اللي الـ API بيرجعها لنفس الصورة: مربعات YOLOv8 مرسومة على الأصل" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", title: "BoroBazar (API لمتجر إلكتروني)", category: "واجهة برمجية خلفية", tech: ["Node.js", "Express.js", "MongoDB", "JWT", "Cloudinary"], icon: <Layers size={22} />, desc: "خلفية فقط، بدون واجهة متجر وبدون نسخة تجريبية: واجهة REST لمتجر فيها JWT وتسجيل بجوجل وتحقق بالبريد ورمز OTP، وأقسام ومنتجات ومستخدمين وتقييمات وطلبات، مع رفع الصور والبريد التلقائي. تحتاج قاعدة MongoDB لتعمل، وفي الريبو صفحة هبوط صغيرة بتوصف نقاط النهاية." , shots: [
+        { repo: "https://github.com/MohamedIbrahem522/BoroBazar-Ecommerce", live: "https://borobazar-api-demo.moibrahem522.workers.dev/", liveLabel: "ديمو المسارات", title: "BoroBazar (API لمتجر إلكتروني)", category: "واجهة برمجية خلفية", tech: ["Node.js", "Express.js", "MongoDB", "JWT", "Cloudinary"], icon: <Layers size={22} />, desc: "خلفية فقط، بدون واجهة متجر: واجهة REST لمتجر فيها JWT وتسجيل بجوجل وتحقق بالبريد ورمز OTP، وأقسام ومنتجات ومستخدمين وتقييمات وطلبات، مع رفع الصور والبريد التلقائي. 31 اختبار تكامل بيشتغلوا على GitHub Actions. والديمو الحي هو نفس المسارات على مخزن في الذاكرة، تقدر تجرب كل واحد وتشوف حالته ووقته والـ JSON بتاعه." , shots: [
           { src: "/imges/cover-bazaar.webp", caption: "صفحة استكشاف الـ API: بيعمل إيه وحالته والبيانات التجريبية" },
           { src: "/imges/bazaar-02-health.webp", caption: "استجابة /health من تشغيل تجريبي: مخزن في الذاكرة، بخمسة أقسام واثني عشر منتجًا" }
         ], },
@@ -88,7 +88,7 @@ const Projects = ({ lang }: { lang: "ar" | "en" }) => {
           { src: "/imges/movie-ar-03-search.webp", caption: "نتائج البحث عن «حرب»: 20 فيلمًا في الصفحة الأولى" },
           { src: "/imges/movie-ar-04-mobile.webp", caption: "الرئيسية على الموبايل بعرض 390 بكسل" }
         ], },
-        { repo: "https://github.com/MohamedIbrahem522/Book-Store", live: "https://book-store-7gck.vercel.app/", liveLabel: "الموقع الحي", title: "متجر الكتب Book Store", category: "مكتبة عربية", tech: ["HTML", "CSS", "JavaScript"], icon: <Rocket size={22} />, desc: "مكتبة عربية: كتاب مميز بخصم، وفهرس فيه 26 كتابًا مع فلاتر للأقسام والسعر، وصفحة كتاب فيها المخزون والشراء، وسلة محفوظة في المتصفح، ووضع نهاري وليلي. واجهة ثابتة بدون خادم." , shots: [
+        { repo: "https://github.com/MohamedIbrahem522/Book-Store", live: "https://mohamedibrahem522.github.io/Book-Store/", liveLabel: "الموقع الحي", title: "متجر الكتب Book Store", category: "مكتبة عربية", tech: ["HTML", "CSS", "JavaScript"], icon: <Rocket size={22} />, desc: "مكتبة عربية: كتاب مميز بخصم، وفهرس فيه 26 كتابًا مع فلاتر للأقسام والسعر، وصفحة كتاب فيها المخزون والشراء، وسلة محفوظة في المتصفح، ووضع نهاري وليلي. واجهة ثابتة بدون خادم." , shots: [
           { src: "/imges/book-ar-05-home.webp", caption: "الرئيسية بالعربي (RTL): الكتاب المميز والبحث وشريط الأقسام" },
           { src: "/imges/book-ar-01-home.webp", caption: "الرئيسية في الوضع الفاتح" },
           { src: "/imges/book-ar-02-catalogue.webp", caption: "كل الكتب: 26 كتابًا مع فلاتر الأقسام" },
