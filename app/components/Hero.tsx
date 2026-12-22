@@ -150,8 +150,8 @@ const Hero = ({ lang, t, userData }: any) => {
                    <MousePointer2 size={18} className="relative z-10" />
                 </div>
                 <div className="font-cairo text-right">
-                   <p className={`text-[10px] text-gray-400 font-bold mb-0.5 ${isAr ? "" : "uppercase tracking-[0.2em]"}`}>{isAr ? "التوفر" : "Availability"}</p>
-                   <p className={`text-xs text-[#06b6d4] font-[900] drop-shadow-[0_0_8px_rgba(6,182,212,0.5)] ${isAr ? "" : "uppercase tracking-tight"}`}>{isAr ? "متاح للعمل" : "Ready for Work"}</p>
+                   <p className="text-[10px] text-gray-400 font-bold uppercase tracking-[0.2em] mb-0.5">Availability</p>
+                   <p className="text-xs text-[#06b6d4] font-[900] tracking-tight drop-shadow-[0_0_8px_rgba(6,182,212,0.5)] uppercase">Ready for Work</p>
                 </div>
               </div>
             </div>
