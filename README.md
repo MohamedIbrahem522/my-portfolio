@@ -8,7 +8,7 @@ My personal portfolio: an Arabic-first bilingual site built with Next.js and Typ
 
 ## What it is
 
-A single page in five sections: hero, skills, experience, projects and contact. Arabic (RTL) is the default and the navbar switches the whole page to English. The projects section shows screenshots of the live work, and the hero links the CV.
+A single page in five sections: hero, skills, experience, projects and contact. The page opens in English; the navbar switch flips the whole page to Arabic with a full RTL layout. The projects section shows screenshots of the live work, and the hero links the CV.
 
 ## Stack
 
