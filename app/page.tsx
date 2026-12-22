@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
@@ -16,13 +16,8 @@ const WA_LINK = {
 };
 
 export default function Home() {
-  // Arabic is the default for first-time visitors; English stays one tap away.
-  const [lang, setLang] = useState<"ar" | "en">("ar");
-
-  useEffect(() => {
-    document.documentElement.lang = lang;
-    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-  }, [lang]);
+  // English is the default for first-time visitors; Arabic stays one tap away.
+  const [lang, setLang] = useState<"ar" | "en">("en");
 
   const content = {
     en: {

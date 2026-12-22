@@ -51,8 +51,8 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html 
-      lang="ar" 
-      dir="rtl" 
+      lang="en" 
+      dir="ltr" 
       data-theme="dark"
       className={cairo.variable} 
       suppressHydrationWarning
