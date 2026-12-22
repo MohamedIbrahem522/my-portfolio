@@ -46,7 +46,7 @@ const About = ({ lang }: { lang: "ar" | "en" }) => {
       lead: "I'm Mohamed Ibrahem, a full-stack (MERN) developer and freelancer, a Computer Science graduate.",
       body: [
         "I built Shop From Dubai, a working Arabic e-commerce store for a client, end to end: the front end, the backend, the database and the deployment.",
-        "I trained 50+ students on Node.js at GDSC, Damhour University."
+        "I trained 50+ students on Node.js at GDSC, Damanhour University."
       ],
       seeking: "I'm looking for a junior full-stack or backend role in Cairo or remote.",
       cvBtn: "Download CV"
@@ -59,7 +59,7 @@ const About = ({ lang }: { lang: "ar" | "en" }) => {
       lead: "أنا محمد إبراهيم، مطور فل ستاك (MERN) وفريلانسر، خريج علوم حاسب.",
       body: [
         "بنيت متجر إلكتروني عربي شغال لعميل — Shop From Dubai — من الأول للآخر: الواجهة والباك إند وقاعدة البيانات والنشر.",
-        "درّبت أكثر من 50 طالب على Node.js في GDSC جامعة دمهور."
+        "درّبت أكثر من 50 طالب على Node.js في GDSC جامعة دمنهور."
       ],
       seeking: "بدور على فرصة junior full-stack أو backend في القاهرة أو ريموت.",
       cvBtn: "تحميل الـ CV"
